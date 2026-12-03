@@ -1,4 +1,5 @@
-// Daily Trivia Ladder - 30 Days of Ladders (300 General-Knowledge Questions)
+// Daily Trivia Ladder: 30 ladders, 300 general-knowledge questions.
+// Each question: rung, topic, q, choices (4), answer (index 0-3), why.
 window.TRIVIA_LADDERS = [
   {
     "id": 1,
@@ -9,12 +10,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which planet in our solar system is famously known as the Red Planet?",
         "choices": [
-          "Venus",
           "Mars",
-          "Jupiter",
-          "Mercury"
+          "Mercury",
+          "Venus",
+          "Jupiter"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Iron oxide (rust) covering the surface gives Mars its distinct reddish glow."
       },
       {
@@ -23,11 +24,11 @@ window.TRIVIA_LADDERS = [
         "q": "What is the main base ingredient in traditional guacamole?",
         "choices": [
           "Cucumber",
-          "Green peas",
           "Avocado",
-          "Zucchini"
+          "Zucchini",
+          "Green peas"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Guacamole comes from the Aztec word ahuacamolli, meaning avocado sauce."
       },
       {
@@ -35,12 +36,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which ocean lies between the eastern coast of the United States and western Europe?",
         "choices": [
-          "Atlantic Ocean",
           "Pacific Ocean",
           "Indian Ocean",
+          "Atlantic Ocean",
           "Arctic Ocean"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "The Atlantic Ocean separates the Americas from Europe and Africa."
       },
       {
@@ -50,10 +51,10 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Greece",
           "Iraq",
-          "Egypt",
-          "Mexico"
+          "Mexico",
+          "Egypt"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Built during the Fourth Dynasty of the Old Kingdom, the Giza pyramids stand just outside Cairo, Egypt."
       },
       {
@@ -75,37 +76,37 @@ window.TRIVIA_LADDERS = [
         "q": "In bowling, what is the term for knocking down all ten pins on three consecutive frames?",
         "choices": [
           "Eagle",
+          "Grand slam",
           "Hat trick",
-          "Turkey",
-          "Grand slam"
+          "Turkey"
         ],
-        "answer": 2,
-        "why": "Three strikes in a row has been called a turkey since late 19th-century bowling tournaments awarded live turkeys as holiday prizes."
+        "answer": 3,
+        "why": "Three strikes in a row is called a turkey. The name is usually traced to old bowling contests that gave out turkeys as holiday prizes."
       },
       {
         "rung": 7,
         "topic": "Film",
         "q": "Who directed the original 1975 blockbuster thriller film Jaws?",
         "choices": [
-          "George Lucas",
+          "Francis Ford Coppola",
           "Steven Spielberg",
           "Martin Scorsese",
-          "Francis Ford Coppola"
+          "George Lucas"
         ],
         "answer": 1,
-        "why": "A 27-year-old Steven Spielberg directed Jaws, establishing the modern summer blockbuster."
+        "why": "Steven Spielberg was still in his twenties when he made Jaws, the film often called the first summer blockbuster."
       },
       {
         "rung": 8,
         "topic": "Language",
         "q": "Which English word for a chaotic uproar originally came from the capital of Hell in John Milton’s epic poem Paradise Lost?",
         "choices": [
-          "Bedlam",
-          "Pandemonium",
           "Mayhem",
-          "Havoc"
+          "Havoc",
+          "Pandemonium",
+          "Bedlam"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Milton coined Pandaemonium in 1667 from Greek roots meaning \"all demons.\""
       },
       {
@@ -113,12 +114,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which chemical element has the highest melting point of any pure metal on the periodic table?",
         "choices": [
-          "Titanium",
-          "Platinum",
           "Tungsten",
-          "Osmium"
+          "Platinum",
+          "Osmium",
+          "Titanium"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Tungsten melts at 3,422°C (6,192°F), which is why it became the standard for incandescent light bulb filaments."
       },
       {
@@ -126,12 +127,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which 1648 series of treaties ended both the Thirty Years’ War and the Eighty Years’ War in Europe?",
         "choices": [
-          "Treaty of Utrecht",
-          "Peace of Westphalia",
           "Treaty of Tordesillas",
-          "Congress of Vienna"
+          "Treaty of Utrecht",
+          "Congress of Vienna",
+          "Peace of Westphalia"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Signed in Münster and Osnabrück, the Peace of Westphalia laid the foundation for modern sovereign nation-states."
       }
     ]
@@ -145,12 +146,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "What is the capital city of France?",
         "choices": [
-          "Lyon",
           "Marseille",
           "Paris",
-          "Nice"
+          "Nice",
+          "Lyon"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Paris has been the political and cultural capital of France for over a millennium."
       },
       {
@@ -159,11 +160,11 @@ window.TRIVIA_LADDERS = [
         "q": "What gas do green plants absorb from the air to make food during photosynthesis?",
         "choices": [
           "Oxygen",
-          "Carbon dioxide",
           "Helium",
+          "Carbon dioxide",
           "Hydrogen"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Plants take in carbon dioxide and water, using sunlight to convert them into glucose and oxygen."
       },
       {
@@ -182,27 +183,27 @@ window.TRIVIA_LADDERS = [
       {
         "rung": 4,
         "topic": "Food",
-        "q": "Which Italian cheese is traditionally used alongside mascarpone or Savoiardi biscuits in tiramisu?",
+        "q": "Which soft Italian cheese is the creamy heart of classic tiramisu?",
         "choices": [
-          "Mascarpone alone",
-          "Gorgonzola",
+          "Mascarpone",
           "Provolone",
-          "Pecorino"
+          "Pecorino",
+          "Gorgonzola"
         ],
         "answer": 0,
-        "why": "Classic tiramisu relies strictly on rich, creamy mascarpone cheese whipped with eggs and sugar."
+        "why": "Tiramisu layers coffee-soaked ladyfingers with mascarpone whipped with eggs and sugar."
       },
       {
         "rung": 5,
         "topic": "Film",
         "q": "In The Wizard of Oz (1939), what color are Dorothy’s magical slippers in the film?",
         "choices": [
-          "Silver",
-          "Ruby red",
           "Emerald green",
-          "Golden yellow"
+          "Golden yellow",
+          "Silver",
+          "Ruby red"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "They were silver in L. Frank Baum’s book, but changed to ruby red to show off early Technicolor."
       },
       {
@@ -211,11 +212,11 @@ window.TRIVIA_LADDERS = [
         "q": "What do you call a word or phrase that reads the exact same backward as forward, such as \"racecar\" or \"kayak\"?",
         "choices": [
           "Anagram",
+          "Onomatopoeia",
           "Palindrome",
-          "Oxymoron",
-          "Onomatopoeia"
+          "Oxymoron"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Palindrome comes from Greek words meaning \"running back again.\""
       },
       {
@@ -223,12 +224,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which female aviator became the first woman to fly solo nonstop across the Atlantic Ocean in 1932?",
         "choices": [
-          "Bessie Coleman",
           "Amelia Earhart",
-          "Harriet Quimby",
-          "Jacqueline Cochran"
+          "Bessie Coleman",
+          "Jacqueline Cochran",
+          "Harriet Quimby"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Amelia Earhart flew from Harbour Grace, Newfoundland, to a pasture near Londonderry, Northern Ireland."
       },
       {
@@ -236,9 +237,9 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which classical composer wrote the famous choral movement \"Ode to Joy\" in his Ninth Symphony while completely deaf?",
         "choices": [
-          "Wolfgang Amadeus Mozart",
-          "Ludwig van Beethoven",
           "Johann Sebastian Bach",
+          "Ludwig van Beethoven",
+          "Wolfgang Amadeus Mozart",
           "Franz Schubert"
         ],
         "answer": 1,
@@ -251,8 +252,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Guyana",
           "Suriname",
-          "French Guiana",
-          "Belize"
+          "Belize",
+          "French Guiana"
         ],
         "answer": 1,
         "why": "Suriname was a Dutch colony until gaining independence in 1975 and kept Dutch as its official language."
@@ -262,12 +263,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the name of the boundary around a black hole beyond which no light or matter can escape?",
         "choices": [
-          "Roche limit",
           "Event horizon",
           "Chandrasekhar limit",
+          "Roche limit",
           "Oort cloud"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Once matter crosses the event horizon, the escape velocity exceeds the speed of light."
       }
     ]
@@ -281,12 +282,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Which citrus fruit is famous for being yellow and sour?",
         "choices": [
+          "Grapefruit",
           "Lime",
           "Lemon",
-          "Orange",
-          "Grapefruit"
+          "Orange"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Lemons get their bright sour punch from citric acid, which makes up about 5% of their juice."
       },
       {
@@ -294,12 +295,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Who was the first President of the United States?",
         "choices": [
-          "Thomas Jefferson",
           "Abraham Lincoln",
-          "George Washington",
-          "John Adams"
+          "John Adams",
+          "Thomas Jefferson",
+          "George Washington"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "George Washington was unanimously elected by the Electoral College and inaugurated in 1789."
       },
       {
@@ -320,10 +321,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which British rock band recorded the iconic 1969 album Abbey Road?",
         "choices": [
-          "The Rolling Stones",
+          "Led Zeppelin",
           "The Beatles",
-          "The Who",
-          "Led Zeppelin"
+          "The Rolling Stones",
+          "The Who"
         ],
         "answer": 1,
         "why": "The Beatles recorded it at EMI Studios on Abbey Road in London, depicted on its famous zebra-crossing cover."
@@ -333,12 +334,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which mountain range forms a natural border between France and Spain?",
         "choices": [
-          "The Alps",
-          "The Pyrenees",
           "The Apennines",
-          "The Carpathians"
+          "The Alps",
+          "The Carpathians",
+          "The Pyrenees"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "The Pyrenees stretch from the Bay of Biscay to the Mediterranean Sea, with Andorra nestled inside."
       },
       {
@@ -346,12 +347,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "In tennis, what single word is used to announce a score of zero?",
         "choices": [
-          "Nil",
-          "Duck",
           "Love",
-          "Blank"
+          "Duck",
+          "Blank",
+          "Nil"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Whether from the French l’œuf (\"the egg,\" shaped like a zero) or playing \"for love,\" love has meant zero for centuries."
       },
       {
@@ -359,38 +360,38 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "What is the collective noun most traditionally used for a group of crows?",
         "choices": [
-          "A parliament",
-          "A murder",
           "An exaltation",
-          "A business"
+          "A business",
+          "A murder",
+          "A parliament"
         ],
-        "answer": 1,
-        "why": "\"A murder of crows\" dates back to 15th-century English folklore and hunting books of courtesy."
+        "answer": 2,
+        "why": "\"A murder of crows\" appears in 15th-century English lists of collective nouns for animals."
       },
       {
         "rung": 8,
         "topic": "Film",
         "q": "Which 1942 romantic drama set in Morocco features Humphrey Bogart saying, \"Here’s looking at you, kid\"?",
         "choices": [
+          "Key Largo",
           "The Maltese Falcon",
-          "Casablanca",
           "To Have and Have Not",
-          "Key Largo"
+          "Casablanca"
         ],
-        "answer": 1,
-        "why": "Bogart improvised the line while teaching Ingrid Bergman poker between takes on the set of Casablanca."
+        "answer": 3,
+        "why": "Bogart says the line to Ingrid Bergman several times in Casablanca, and it became one of the most quoted lines in film."
       },
       {
         "rung": 9,
         "topic": "Science",
         "q": "Which bone in the human body is the smallest and lightest?",
         "choices": [
-          "Stapes (stirrup)",
-          "Pisiform",
           "Hyoid",
+          "Pisiform",
+          "Stapes (stirrup)",
           "Coccyx"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Located in the middle ear, the stapes measures only about 3 by 2.5 millimeters."
       },
       {
@@ -398,12 +399,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which ancient Mesopotamian king is renowned for creating one of the earliest complete written legal codes on a basalt stele?",
         "choices": [
-          "Nebuchadnezzar II",
-          "Sargon of Akkad",
           "Hammurabi",
-          "Cyrus the Great"
+          "Nebuchadnezzar II",
+          "Cyrus the Great",
+          "Sargon of Akkad"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Hammurabi, the sixth Amorite king of Babylon, issued his 282-law code around 1750 BCE."
       }
     ]
@@ -417,10 +418,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "At sea level, what happens to liquid water when it is cooled to 0°C (32°F)?",
         "choices": [
-          "It boils",
+          "It glows",
           "It freezes into ice",
-          "It turns into steam",
-          "It glows"
+          "It boils",
+          "It turns into steam"
         ],
         "answer": 1,
         "why": "0°C (32°F) is the freezing point of pure water at standard atmospheric pressure."
@@ -430,12 +431,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "In baseball, how many bases must a batter touch to score a run?",
         "choices": [
+          "Two",
           "Three",
           "Four",
-          "Five",
-          "Two"
+          "Five"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "A runner touches first, second, third, and finally home plate—four bases in total."
       },
       {
@@ -444,9 +445,9 @@ window.TRIVIA_LADDERS = [
         "q": "Which continent is home to kangaroos and koalas in the wild?",
         "choices": [
           "Africa",
-          "South America",
+          "Asia",
           "Australia",
-          "Asia"
+          "South America"
         ],
         "answer": 2,
         "why": "Australia’s long geographic isolation allowed marsupials like kangaroos and koalas to thrive."
@@ -456,12 +457,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What type of pastry dough is used to make classic French profiteroles and éclairs?",
         "choices": [
-          "Filo dough",
-          "Choux pastry",
           "Shortcrust pastry",
-          "Brioche dough"
+          "Brioche dough",
+          "Filo dough",
+          "Choux pastry"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Pâte à choux uses high moisture to create steam in the oven, puffing the pastry hollow so it can hold cream."
       },
       {
@@ -469,12 +470,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "In English grammar, what part of speech modifies a verb, an adjective, or another of its own kind?",
         "choices": [
-          "Preposition",
           "Pronoun",
           "Adverb",
+          "Preposition",
           "Conjunction"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Adverbs answer questions like how, when, where, or to what extent an action happens."
       },
       {
@@ -482,12 +483,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which American jazz trumpeter and singer was affectionately nicknamed \"Satchmo\"?",
         "choices": [
-          "Miles Davis",
-          "Dizzy Gillespie",
           "Louis Armstrong",
-          "Chet Baker"
+          "Chet Baker",
+          "Dizzy Gillespie",
+          "Miles Davis"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "New Orleans pioneer Louis Armstrong earned the nickname \"Satchmo,\" short for \"satchel mouth.\""
       },
       {
@@ -508,10 +509,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Which was the very first feature-length animated movie released by Walt Disney Productions in 1937?",
         "choices": [
+          "Bambi",
           "Pinocchio",
-          "Fantasia",
           "Snow White and the Seven Dwarfs",
-          "Bambi"
+          "Fantasia"
         ],
         "answer": 2,
         "why": "Snow White and the Seven Dwarfs premiered in December 1937 and proved audiences would watch a full-length cartoon."
@@ -523,10 +524,10 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Danube",
           "Rhine",
-          "Volga",
-          "Dnipro"
+          "Dnipro",
+          "Volga"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Flowing 3,531 km (2,194 miles) through Russia into the Caspian Sea, the Volga is Europe’s longest river."
       },
       {
@@ -534,12 +535,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which physicist formulated the uncertainty principle, stating that a particle’s exact position and momentum cannot be known simultaneously?",
         "choices": [
-          "Erwin Schrödinger",
-          "Max Planck",
           "Werner Heisenberg",
-          "Niels Bohr"
+          "Niels Bohr",
+          "Max Planck",
+          "Erwin Schrödinger"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Werner Heisenberg published his uncertainty principle in 1927, a cornerstone of quantum mechanics."
       }
     ]
@@ -568,8 +569,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Vanilla bean",
           "Cacao bean",
-          "Coffee bean",
-          "Soybean"
+          "Soybean",
+          "Coffee bean"
         ],
         "answer": 1,
         "why": "Cacao beans are harvested from the pods of the Theobroma cacao tree, fermented, dried, and roasted."
@@ -579,12 +580,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which US state is made up entirely of volcanic islands in the Pacific Ocean?",
         "choices": [
+          "Hawaii",
           "Florida",
           "California",
-          "Hawaii",
           "Alaska"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Hawaii is an archipelago of volcanic islands formed over a hotspot in the central Pacific."
       },
       {
@@ -592,36 +593,36 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the chemical symbol for gold on the periodic table?",
         "choices": [
-          "Gd",
           "Go",
-          "Ag",
-          "Au"
+          "Gd",
+          "Au",
+          "Ag"
         ],
-        "answer": 3,
+        "answer": 2,
         "why": "Au comes from aurum, the Latin word for gold (\"shining dawn\")."
       },
       {
         "rung": 5,
         "topic": "Sport",
-        "q": "Which prestigious cycling race finishes each summer on the Champs-Élysées in Paris?",
+        "q": "Which famous cycling race traditionally finishes each summer on the Champs-Élysées in Paris?",
         "choices": [
-          "Giro d’Italia",
-          "Tour de France",
           "Vuelta a España",
-          "Paris-Roubaix"
+          "Giro d’Italia",
+          "Paris-Roubaix",
+          "Tour de France"
         ],
-        "answer": 1,
-        "why": "Since 1975, the final stage of the Tour de France has traditionally finished on the Champs-Élysées."
+        "answer": 3,
+        "why": "Since 1975 the last stage of the Tour de France has usually ended on the Champs-Élysées."
       },
       {
         "rung": 6,
         "topic": "Film",
         "q": "Which actor portrayed Indiana Jones in Raiders of the Lost Ark (1981)?",
         "choices": [
-          "Tom Selleck",
+          "Mel Gibson",
           "Harrison Ford",
           "Kurt Russell",
-          "Mel Gibson"
+          "Tom Selleck"
         ],
         "answer": 1,
         "why": "Tom Selleck was originally cast, but CBS wouldn’t release him from Magnum, P.I., leading to Harrison Ford’s iconic turn."
@@ -631,10 +632,10 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which ship carried the Pilgrims from Plymouth, England, to the New World in 1620?",
         "choices": [
-          "Santa Maria",
+          "Discovery",
           "Mayflower",
           "Endeavour",
-          "Discovery"
+          "Santa Maria"
         ],
         "answer": 1,
         "why": "After a 66-day voyage across the Atlantic, the Mayflower anchored off Cape Cod in November 1620."
@@ -644,12 +645,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Which Japanese loanword used in English literally translates to \"empty orchestra\"?",
         "choices": [
+          "Emoji",
           "Origami",
-          "Karaoke",
           "Tsunami",
-          "Emoji"
+          "Karaoke"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Karaoke combines kara (\"empty\") and ōkesutora (\"orchestra\")—music playing without a lead vocalist."
       },
       {
@@ -657,12 +658,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which African country has the highest number of ancient pyramids still standing today?",
         "choices": [
-          "Egypt",
-          "Sudan",
           "Ethiopia",
-          "Mali"
+          "Mali",
+          "Sudan",
+          "Egypt"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Sudan has over 200 Nubian pyramids built by the rulers of the Kushite kingdoms, nearly double Egypt’s count."
       },
       {
@@ -670,12 +671,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the name of the process by which a solid changes directly into a gas without first becoming a liquid?",
         "choices": [
-          "Condensation",
           "Sublimation",
+          "Condensation",
           "Deposition",
           "Transpiration"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Dry ice (solid carbon dioxide) turning directly into vapor at room temperature is a classic example of sublimation."
       }
     ]
@@ -702,38 +703,38 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which organ in the human body is responsible for pumping blood?",
         "choices": [
-          "Lungs",
           "Liver",
           "Heart",
+          "Lungs",
           "Stomach"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "The human heart beats roughly 100,000 times a day to circulate blood through the body."
       },
       {
         "rung": 3,
         "topic": "Food",
-        "q": "Sushi originated in which country?",
+        "q": "Nigiri, a slice of fish pressed onto a small mound of rice, is a classic dish from which country?",
         "choices": [
-          "China",
           "Thailand",
-          "Japan",
-          "South Korea"
+          "South Korea",
+          "China",
+          "Japan"
         ],
-        "answer": 2,
-        "why": "Modern nigiri sushi developed in Edo (now Tokyo), Japan, in the early 19th century."
+        "answer": 3,
+        "why": "Nigiri sushi took shape in Edo (now Tokyo), Japan, in the early 1800s as a fast street snack."
       },
       {
         "rung": 4,
         "topic": "Geography",
         "q": "What is the largest desert in the world that is NOT located in the polar regions?",
         "choices": [
-          "Gobi Desert",
           "Sahara Desert",
-          "Kalahari Desert",
-          "Mojave Desert"
+          "Gobi Desert",
+          "Mojave Desert",
+          "Kalahari Desert"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Spanning 9.2 million square kilometers across North Africa, the Sahara is the largest hot desert on Earth."
       },
       {
@@ -742,9 +743,9 @@ window.TRIVIA_LADDERS = [
         "q": "In the Star Wars original trilogy, what is the relationship between Darth Vader and Luke Skywalker?",
         "choices": [
           "Brothers",
-          "Uncle and nephew",
+          "Master and clone",
           "Father and son",
-          "Master and clone"
+          "Uncle and nephew"
         ],
         "answer": 2,
         "why": "Vader delivers the famous revelation \"No, I am your father\" in The Empire Strikes Back (1980)."
@@ -754,12 +755,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Who painted the ceiling of the Sistine Chapel in Vatican City between 1508 and 1512?",
         "choices": [
-          "Leonardo da Vinci",
-          "Michelangelo",
           "Raphael",
-          "Donatello"
+          "Leonardo da Vinci",
+          "Donatello",
+          "Michelangelo"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Michelangelo Buonarroti painted the intricate frescoes standing on high wooden scaffolding he designed himself."
       },
       {
@@ -767,25 +768,25 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "What is the exact official distance of a modern marathon race in miles and yards?",
         "choices": [
+          "24 miles, 500 yards",
           "25 miles flat",
           "26 miles, 385 yards",
-          "24 miles, 500 yards",
           "27 miles, 100 yards"
         ],
-        "answer": 1,
-        "why": "Standardized at the 1908 London Olympics so the race could stretch from Windsor Castle to the royal box at White City Stadium."
+        "answer": 2,
+        "why": "The distance comes from the 1908 London Olympics course, which ran from Windsor Castle to the royal box, and became the official standard in 1921."
       },
       {
         "rung": 8,
         "topic": "Music",
         "q": "Which Italian musical term instructs a performer to pluck the strings of a violin or cello with their fingers instead of using the bow?",
         "choices": [
-          "Staccato",
-          "Glissando",
+          "Arpeggio",
           "Pizzicato",
-          "Arpeggio"
+          "Staccato",
+          "Glissando"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Pizzicato translates roughly to \"pinched\" or \"plucked\" in Italian."
       },
       {
@@ -793,12 +794,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Which spice, harvested by hand from the stigmas of the Crocus sativus flower, is the most expensive spice in the world by weight?",
         "choices": [
+          "Vanilla",
           "Cardamom",
           "Saffron",
-          "Vanilla",
           "Sumac"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "It takes roughly 75,000 crocus blossoms—each producing just three crimson threads—to yield one pound of saffron."
       },
       {
@@ -806,12 +807,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which two landlocked countries in the world are \"doubly landlocked,\" meaning they are surrounded entirely by other landlocked countries?",
         "choices": [
-          "Switzerland and Austria",
           "Liechtenstein and Uzbekistan",
-          "Bolivia and Paraguay",
-          "Nepal and Bhutan"
+          "Nepal and Bhutan",
+          "Switzerland and Austria",
+          "Bolivia and Paraguay"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Liechtenstein in Central Europe and Uzbekistan in Central Asia are the only two doubly landlocked nations on Earth."
       }
     ]
@@ -825,12 +826,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What force pulls objects down toward the center of the Earth?",
         "choices": [
-          "Magnetism",
-          "Friction",
           "Gravity",
-          "Inertia"
+          "Friction",
+          "Inertia",
+          "Magnetism"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Gravity is the attractive force between all masses, keeping our feet on the ground and the Moon in orbit."
       },
       {
@@ -839,11 +840,11 @@ window.TRIVIA_LADDERS = [
         "q": "In which city would you find the Big Ben clock tower and the River Thames?",
         "choices": [
           "Dublin",
+          "Manchester",
           "Edinburgh",
-          "London",
-          "Manchester"
+          "London"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "The Elizabeth Tower (housing the Great Bell, Big Ben) stands at the north end of the Palace of Westminster in London."
       },
       {
@@ -852,11 +853,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which sport uses terms like \"slam dunk,\" \"free throw,\" and \"three-pointer\"?",
         "choices": [
           "Volleyball",
-          "Basketball",
           "Handball",
+          "Basketball",
           "Water polo"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Invented by Dr. James Naismith in 1891, basketball scores 1, 2, or 3 points per basket."
       },
       {
@@ -864,12 +865,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which ancient civilization built the mountain citadel of Machu Picchu in the Andes?",
         "choices": [
-          "Maya",
-          "Aztec",
+          "Olmec",
           "Inca",
-          "Olmec"
+          "Maya",
+          "Aztec"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Built in the 15th century under Inca Emperor Pachacuti, Machu Picchu sits high in the Peruvian Andes."
       },
       {
@@ -877,12 +878,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What is the main grain used to make traditional Italian polenta?",
         "choices": [
-          "Wheat",
+          "Oats",
           "Barley",
-          "Corn (maize)",
-          "Oats"
+          "Wheat",
+          "Corn (maize)"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Modern polenta is made by slowly simmering coarsely ground yellow or white cornmeal."
       },
       {
@@ -890,12 +891,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "In literature, what is a 14-line poem written in iambic pentameter called?",
         "choices": [
-          "Haiku",
-          "Limerick",
           "Sonnet",
-          "Villanelle"
+          "Villanelle",
+          "Haiku",
+          "Limerick"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Perfected by Petrarch and Shakespeare, the sonnet comes from the Italian sonetto (\"little song\")."
       },
       {
@@ -903,12 +904,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Which 1994 film won Tom Hanks his second consecutive Academy Award for Best Actor?",
         "choices": [
+          "Saving Private Ryan",
           "Philadelphia",
           "Forrest Gump",
-          "Apollo 13",
-          "Saving Private Ryan"
+          "Apollo 13"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Hanks won for Philadelphia (1993) and followed it immediately with Forrest Gump (1994)."
       },
       {
@@ -916,10 +917,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which legendary guitar player famously set his Fender Stratocaster on fire at the 1967 Monterey Pop Festival?",
         "choices": [
-          "Eric Clapton",
+          "Jeff Beck",
           "Jimi Hendrix",
           "Jimmy Page",
-          "Jeff Beck"
+          "Eric Clapton"
         ],
         "answer": 1,
         "why": "Jimi Hendrix ended his set with \"Wild Thing\" by kneeling over his guitar and igniting it with lighter fluid."
@@ -927,27 +928,27 @@ window.TRIVIA_LADDERS = [
       {
         "rung": 9,
         "topic": "Science",
-        "q": "What is the only metal besides mercury that is liquid at or near normal room temperature (melting at 29.76°C / 85.57°F)?",
+        "q": "Which metal melts at about 29.8°C (85.6°F), low enough to melt in the warmth of your hand?",
         "choices": [
-          "Bismuth",
           "Gallium",
+          "Bismuth",
           "Cadmium",
           "Cobalt"
         ],
-        "answer": 1,
-        "why": "Gallium has such a low melting point that a solid piece will melt right in the warmth of your hand."
+        "answer": 0,
+        "why": "Gallium is solid on a cool shelf but turns liquid just above room temperature."
       },
       {
         "rung": 10,
         "topic": "History",
         "q": "Which Byzantine Emperor commissioned the massive codification of Roman law known as the Corpus Juris Civilis in the 6th century?",
         "choices": [
+          "Basil II",
           "Constantine I",
           "Justinian I",
-          "Heraclius",
-          "Basil II"
+          "Heraclius"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "The Code of Justinian still forms the bedrock of civil law traditions across continental Europe and beyond."
       }
     ]
@@ -962,11 +963,11 @@ window.TRIVIA_LADDERS = [
         "q": "What do bees collect from flowers to make honey?",
         "choices": [
           "Tree bark",
-          "Morning dew",
           "Nectar",
-          "Soil"
+          "Soil",
+          "Morning dew"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Honeybees gather sugary flower nectar and fan it with their wings in the hive to evaporate water into thick honey."
       },
       {
@@ -975,11 +976,11 @@ window.TRIVIA_LADDERS = [
         "q": "What is the center of an atom called, where protons and neutrons are found?",
         "choices": [
           "Shell",
-          "Nucleus",
+          "Crust",
           "Membrane",
-          "Crust"
+          "Nucleus"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Discovered by Ernest Rutherford in 1911, the dense atomic nucleus contains nearly all of an atom’s mass."
       },
       {
@@ -987,12 +988,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which country gifted the Statue of Liberty to the United States in the 1880s?",
         "choices": [
-          "United Kingdom",
           "Spain",
           "France",
-          "Italy"
+          "Italy",
+          "United Kingdom"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Designed by Frédéric Auguste Bartholdi with a steel framework by Gustave Eiffel, it was a gift from the people of France."
       },
       {
@@ -1001,11 +1002,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which family of orchestra instruments includes the flute, clarinet, oboe, and bassoon?",
         "choices": [
           "Brass",
-          "Woodwinds",
+          "Strings",
           "Percussion",
-          "Strings"
+          "Woodwinds"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Woodwinds produce sound by splitting air across an edge (flute) or vibrating a single or double reed."
       },
       {
@@ -1013,13 +1014,13 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "What is the capital city of Canada?",
         "choices": [
-          "Toronto",
-          "Vancouver",
+          "Ottawa",
           "Montreal",
-          "Ottawa"
+          "Vancouver",
+          "Toronto"
         ],
-        "answer": 3,
-        "why": "Queen Victoria chose Ottawa in 1857 because it sat right on the border between Ontario and Quebec."
+        "answer": 0,
+        "why": "Queen Victoria chose Ottawa as the capital in 1857, partly because it sat between English- and French-speaking Canada."
       },
       {
         "rung": 6,
@@ -1027,11 +1028,11 @@ window.TRIVIA_LADDERS = [
         "q": "In Citizen Kane (1941), what turns out to be the meaning of Charles Foster Kane’s dying word, \"Rosebud\"?",
         "choices": [
           "His first newspaper",
+          "An opera house",
           "His childhood sled",
-          "A racehorse",
-          "An opera house"
+          "A racehorse"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "The final shot reveals \"Rosebud\" painted on the wooden sled Kane was riding the day he was taken from his childhood home."
       },
       {
@@ -1040,9 +1041,9 @@ window.TRIVIA_LADDERS = [
         "q": "In golf, what is the score called when a player completes a hole in three strokes under par?",
         "choices": [
           "Birdie",
-          "Eagle",
+          "Bogey",
           "Albatross (Double Eagle)",
-          "Bogey"
+          "Eagle"
         ],
         "answer": 2,
         "why": "One under is a birdie, two under is an eagle, and the rare three under par is an albatross (or double eagle)."
@@ -1052,9 +1053,9 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "What is a word formed by blending the sounds and meanings of two others, such as \"brunch\" (breakfast + lunch) or \"smog\" (smoke + fog)?",
         "choices": [
-          "Spoonerism",
-          "Portmanteau",
           "Malapropism",
+          "Portmanteau",
+          "Spoonerism",
           "Euphemism"
         ],
         "answer": 1,
@@ -1065,12 +1066,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which moon of Saturn is the only moon in our solar system known to have a dense, nitrogen-rich atmosphere and liquid surface lakes?",
         "choices": [
-          "Enceladus",
           "Titan",
+          "Io",
           "Ganymede",
-          "Io"
+          "Enceladus"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Titan has a thick golden haze and stable surface lakes and rivers made of liquid methane and ethane."
       },
       {
@@ -1078,12 +1079,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which battle in 1066 saw William the Conqueror defeat King Harold Godwinson to claim the English throne?",
         "choices": [
+          "Battle of Bosworth Field",
           "Battle of Agincourt",
-          "Battle of Hastings",
           "Battle of Stamford Bridge",
-          "Battle of Bosworth Field"
+          "Battle of Hastings"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Fought on October 14, 1066, the Battle of Hastings ushered in Norman rule over England."
       }
     ]
@@ -1123,13 +1124,13 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the largest mammal ever known to have lived on Earth?",
         "choices": [
-          "African Elephant",
           "Blue Whale",
-          "Giraffe",
-          "Colossal Squid"
+          "Colossal Squid",
+          "African Elephant",
+          "Giraffe"
         ],
-        "answer": 1,
-        "why": "Growing up to 100 feet long and 200 tons, the blue whale is larger than even the biggest known dinosaurs."
+        "answer": 0,
+        "why": "Blue whales can reach about 30 meters (98 feet) long, bigger than any known dinosaur."
       },
       {
         "rung": 4,
@@ -1149,12 +1150,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Who wrote the tragic play Romeo and Juliet?",
         "choices": [
+          "Charles Dickens",
           "Christopher Marlowe",
-          "William Shakespeare",
           "Geoffrey Chaucer",
-          "Charles Dickens"
+          "William Shakespeare"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "William Shakespeare wrote the famous tragedy of the star-crossed lovers of Verona in the mid-1590s."
       },
       {
@@ -1176,11 +1177,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which 1999 science-fiction film directed by the Wachowskis popularized the slow-motion \"bullet time\" camera effect?",
         "choices": [
           "Dark City",
+          "Blade Runner",
           "The Matrix",
-          "Minority Report",
-          "Blade Runner"
+          "Minority Report"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "The Matrix used a ring of still cameras firing sequentially around Keanu Reeves to freeze and rotate the action."
       },
       {
@@ -1188,12 +1189,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which Polish-born scientist remains the only person in history to win Nobel Prizes in two different scientific fields (Physics and Chemistry)?",
         "choices": [
-          "Lise Meitner",
           "Marie Curie",
           "Rosalind Franklin",
-          "Irène Joliot-Curie"
+          "Irène Joliot-Curie",
+          "Lise Meitner"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Marie Skłodowska Curie won the Physics prize in 1903 and the Chemistry prize in 1911 for discovering polonium and radium."
       },
       {
@@ -1201,10 +1202,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which strait separates the Asian part of Turkey from the European part at Istanbul?",
         "choices": [
-          "Strait of Gibraltar",
+          "Strait of Malacca",
           "Bosphorus Strait",
-          "Strait of Hormuz",
-          "Strait of Malacca"
+          "Strait of Gibraltar",
+          "Strait of Hormuz"
         ],
         "answer": 1,
         "why": "The Bosphorus connects the Black Sea to the Sea of Marmara and divides Istanbul across two continents."
@@ -1214,12 +1215,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the name of the mathematical sequence in which each number is the sum of the two preceding ones (0, 1, 1, 2, 3, 5, 8, 13...)?",
         "choices": [
+          "Fourier series",
           "Pascal sequence",
-          "Fibonacci sequence",
           "Euler progression",
-          "Fourier series"
+          "Fibonacci sequence"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Introduced to Western mathematics by Leonardo of Pisa (Fibonacci) in his 1202 book Liber Abaci."
       }
     ]
@@ -1233,12 +1234,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which star is at the center of our solar system?",
         "choices": [
-          "Polaris",
-          "Sirius",
           "The Sun",
-          "Alpha Centauri"
+          "Alpha Centauri",
+          "Sirius",
+          "Polaris"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "The Sun contains 99.86% of all the mass in our solar system and keeps all the planets in orbit."
       },
       {
@@ -1246,12 +1247,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "In American football, how many points is a touchdown worth before the extra-point kick?",
         "choices": [
+          "Two",
           "Three",
           "Six",
-          "Seven",
-          "Two"
+          "Seven"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "A touchdown scores 6 points, followed by a chance for a 1-point kick or a 2-point conversion."
       },
       {
@@ -1259,12 +1260,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What vegetable are French fries made from?",
         "choices": [
-          "Turnip",
-          "Potato",
+          "Celery",
           "Carrot",
-          "Celery"
+          "Potato",
+          "Turnip"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Russet potatoes are favored for French fries because their high starch and low moisture make them crispy outside and fluffy inside."
       },
       {
@@ -1285,12 +1286,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which country is shaped remarkably like a high-heeled boot kicking the island of Sicily?",
         "choices": [
-          "Greece",
           "Portugal",
-          "Italy",
-          "Croatia"
+          "Greece",
+          "Croatia",
+          "Italy"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "The Italian Peninsula juts into the Mediterranean with Puglia forming the heel and Calabria forming the toe."
       },
       {
@@ -1298,12 +1299,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which famous ocean liner sank on its maiden voyage in April 1912 after striking an iceberg in the North Atlantic?",
         "choices": [
-          "RMS Lusitania",
           "RMS Titanic",
+          "RMS Lusitania",
           "HMHS Britannic",
           "RMS Queen Mary"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Bound from Southampton to New York City, the Titanic sank in the early hours of April 15, 1912."
       },
       {
@@ -1312,11 +1313,11 @@ window.TRIVIA_LADDERS = [
         "q": "In classical music notation, what does the Italian dynamic marking \"fortissimo\" (ff) mean?",
         "choices": [
           "Very soft",
-          "Gradually slower",
           "Very loud",
-          "Sweetly and smoothly"
+          "Sweetly and smoothly",
+          "Gradually slower"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Forte means loud, and the suffix -issimo intensifies it to \"very loud.\""
       },
       {
@@ -1324,10 +1325,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Which figure of speech pairs two contradictory terms side by side, such as \"deafening silence\" or \"bittersweet\"?",
         "choices": [
-          "Hyperbole",
+          "Metonymy",
           "Synecdoche",
           "Oxymoron",
-          "Metonymy"
+          "Hyperbole"
         ],
         "answer": 2,
         "why": "Oxymoron itself comes from Greek roots meaning \"sharp\" (oxys) and \"dull\" (mōros)."
@@ -1337,13 +1338,13 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What is the Japanese culinary term for the fifth basic taste, often described as savory or meaty and triggered by glutamates?",
         "choices": [
-          "Shio",
-          "Umami",
+          "Koji",
           "Dashi",
-          "Koji"
+          "Shio",
+          "Umami"
         ],
-        "answer": 1,
-        "why": "Chemist Kikunae Ikeda identified glutamate in kelp broth in 1908 and named the taste umami (\"pleasant savoryness\")."
+        "answer": 3,
+        "why": "Chemist Kikunae Ikeda found glutamate in kelp broth in 1908 and named its taste umami, roughly \"pleasant savory taste.\""
       },
       {
         "rung": 10,
@@ -1352,10 +1353,10 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Mesosphere",
           "Thermosphere",
-          "Stratosphere",
-          "Exosphere"
+          "Exosphere",
+          "Stratosphere"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Extending from roughly 10 to 50 km above Earth, the stratosphere absorbs ultraviolet radiation via its ozone layer."
       }
     ]
@@ -1371,8 +1372,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Vinegar",
           "Water",
-          "Olive oil",
-          "Maple syrup"
+          "Maple syrup",
+          "Olive oil"
         ],
         "answer": 1,
         "why": "Freshly boiled or heated water infuses the flavor from cured Camellia sinensis tea leaves."
@@ -1382,12 +1383,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "On which continent is the country of Brazil located?",
         "choices": [
-          "Europe",
-          "Africa",
           "South America",
-          "North America"
+          "Africa",
+          "North America",
+          "Europe"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Brazil is the largest country in South America, covering nearly half the continent’s land area."
       },
       {
@@ -1408,10 +1409,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which pop icon released the best-selling 1982 album Thriller?",
         "choices": [
-          "Prince",
           "Stevie Wonder",
+          "Lionel Richie",
           "Michael Jackson",
-          "Lionel Richie"
+          "Prince"
         ],
         "answer": 2,
         "why": "Produced by Quincy Jones, Michael Jackson’s Thriller became the best-selling album in recording history."
@@ -1419,14 +1420,14 @@ window.TRIVIA_LADDERS = [
       {
         "rung": 5,
         "topic": "History",
-        "q": "Which document, signed by King John of England at Runnymede in 1215, established that the king was subject to the law?",
+        "q": "Which document, sealed by King John of England at Runnymede in 1215, established that the king was subject to the law?",
         "choices": [
           "Domesday Book",
-          "Magna Carta",
           "Bill of Rights",
+          "Magna Carta",
           "Edict of Nantes"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "The Magna Carta (\"Great Charter\") limited royal power and became a foundation for constitutional liberty."
       },
       {
@@ -1435,11 +1436,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which Grand Slam tennis tournament is played every summer on outdoor grass courts?",
         "choices": [
           "French Open",
+          "Wimbledon",
           "US Open",
-          "Australian Open",
-          "Wimbledon"
+          "Australian Open"
         ],
-        "answer": 3,
+        "answer": 1,
         "why": "Founded in 1877 at the All England Club in London, Wimbledon is the oldest tennis tournament and the only Major still on grass."
       },
       {
@@ -1447,12 +1448,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Who composed the unforgettable two-note shark theme for Jaws as well as the scores for Star Wars and Jurassic Park?",
         "choices": [
-          "Hans Zimmer",
-          "Ennio Morricone",
           "John Williams",
-          "Danny Elfman"
+          "Danny Elfman",
+          "Ennio Morricone",
+          "Hans Zimmer"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "John Williams has won five Oscars and received over 50 Academy Award nominations across six decades."
       },
       {
@@ -1460,12 +1461,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "What is the name of the mark (¨) placed over a vowel in German words like \"über\" or \"schön\" to indicate a change in vowel sound?",
         "choices": [
-          "Cedilla",
           "Tilde",
-          "Umlaut",
-          "Circumflex"
+          "Circumflex",
+          "Cedilla",
+          "Umlaut"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Umlaut literally means \"altered sound\" in German."
       },
       {
@@ -1473,10 +1474,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which blood type is known as the \"universal donor\" for red blood cells because it lacks A, B, and Rh antigens?",
         "choices": [
-          "AB positive",
-          "O negative",
           "A negative",
-          "B positive"
+          "O negative",
+          "B positive",
+          "AB positive"
         ],
         "answer": 1,
         "why": "O-negative red blood cells can be safely transfused into patients of any blood group during emergencies."
@@ -1486,12 +1487,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "What is the name of the deepest known point in Earth’s oceans, located at the southern end of the Mariana Trench?",
         "choices": [
+          "Horizon Deep",
           "Puerto Rico Trench",
           "Challenger Deep",
-          "Java Trench",
-          "Horizon Deep"
+          "Java Trench"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Named after the British Royal Navy survey ship HMS Challenger, Challenger Deep plunges nearly 11,000 meters (36,000 feet)."
       }
     ]
@@ -1505,12 +1506,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which natural satellite orbits the Earth and lights up our night sky?",
         "choices": [
-          "Phobos",
           "The Moon",
           "Europa",
-          "Halley’s Comet"
+          "Halley’s Comet",
+          "Phobos"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Earth’s Moon orbits at an average distance of about 384,400 km (238,855 miles) and drives our ocean tides."
       },
       {
@@ -1518,26 +1519,26 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "On a classic Margherita pizza, what are the three signature toppings that match the colors of the Italian flag?",
         "choices": [
-          "Pepperoni, sausage, and olives",
-          "Tomato, mozzarella, and fresh basil",
           "Pineapple, ham, and cheddar",
-          "Mushrooms, onions, and spinach"
+          "Mushrooms, onions, and spinach",
+          "Pepperoni, sausage, and olives",
+          "Tomato, mozzarella, and fresh basil"
         ],
-        "answer": 1,
-        "why": "Red tomato sauce, white mozzarella, and green basil leaves were crafted in Naples in 1889 in honor of Queen Margherita."
+        "answer": 3,
+        "why": "The story goes that a Naples pizza maker made it in 1889 for Queen Margherita, matching the red, white and green of the flag."
       },
       {
         "rung": 3,
         "topic": "Geography",
-        "q": "Which famous clock-and-bell landmark stands in Philadelphia, Pennsylvania, and is known for its large crack?",
+        "q": "Which famous bell in Philadelphia, Pennsylvania, is known for its large crack?",
         "choices": [
+          "Union Bell",
           "Freedom Bell",
           "Liberty Bell",
-          "Union Bell",
           "Independence Chime"
         ],
-        "answer": 1,
-        "why": "Cast in 1752 and inscribed \"Proclaim Liberty Throughout All the Land,\" the Liberty Bell is an enduring symbol of American independence."
+        "answer": 2,
+        "why": "First cast in 1752 and recast in 1753, the Liberty Bell is inscribed \"Proclaim Liberty Throughout All the Land.\""
       },
       {
         "rung": 4,
@@ -1546,8 +1547,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Bobsled",
           "Curling",
-          "Luge",
-          "Skeleton"
+          "Skeleton",
+          "Luge"
         ],
         "answer": 1,
         "why": "Originating in 16th-century Scotland, curling uses sweeping to warm the ice slightly so the 44-pound granite stone curls toward the target."
@@ -1557,12 +1558,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Which 19th-century British novelist created the unforgettable characters Ebenezer Scrooge, Oliver Twist, and David Copperfield?",
         "choices": [
-          "Thomas Hardy",
-          "Charles Dickens",
+          "Arthur Conan Doyle",
           "Jane Austen",
-          "Arthur Conan Doyle"
+          "Thomas Hardy",
+          "Charles Dickens"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Charles Dickens serialized his novels in weekly and monthly magazines, captivating Victorian readers."
       },
       {
@@ -1570,12 +1571,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which stringed instrument is the largest and lowest-pitched member of the standard orchestral string section?",
         "choices": [
-          "Viola",
-          "Cello",
           "Double bass",
-          "Harpsichord"
+          "Cello",
+          "Harpsichord",
+          "Viola"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Standing around six feet tall, the double bass (or contrabass) anchors the harmony of both symphony orchestras and jazz combos."
       },
       {
@@ -1584,9 +1585,9 @@ window.TRIVIA_LADDERS = [
         "q": "Which astronaut stepped onto the lunar surface on July 20, 1969, and declared, \"That’s one small step for [a] man, one giant leap for mankind\"?",
         "choices": [
           "Buzz Aldrin",
-          "Michael Collins",
+          "John Glenn",
           "Neil Armstrong",
-          "John Glenn"
+          "Michael Collins"
         ],
         "answer": 2,
         "why": "Apollo 11 Commander Neil Armstrong became the first human to walk on the Moon at Tranquility Base."
@@ -1596,12 +1597,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Which 1954 Japanese masterpiece directed by Akira Kurosawa inspired the American Western remake The Magnificent Seven?",
         "choices": [
-          "Rashomon",
-          "Seven Samurai",
           "Yojimbo",
-          "Ran"
+          "Rashomon",
+          "Ran",
+          "Seven Samurai"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Seven Samurai pioneered the team-assembly action plot where villagers hire seven masterless warriors to defend their harvest."
       },
       {
@@ -1609,12 +1610,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the name of the seismic scale introduced in 1979 that modern seismologists use to measure the total energy released by large earthquakes (replacing the older Richter scale)?",
         "choices": [
-          "Beaufort scale",
           "Moment magnitude scale",
+          "Mohs scale",
           "Fujita scale",
-          "Mohs scale"
+          "Beaufort scale"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Developed by Thomas C. Hanks and Hiroo Kanamori, the moment magnitude scale (Mw) doesn’t saturate even on massive earthquakes."
       },
       {
@@ -1622,10 +1623,10 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which ancient library in Egypt, founded under the Ptolemaic dynasty in the 3rd century BCE, was the most famous center of scholarship in the classical Mediterranean world?",
         "choices": [
-          "Library of Pergamum",
+          "Library of Celsus",
           "Library of Alexandria",
           "Library of Ashurbanipal",
-          "Library of Celsus"
+          "Library of Pergamum"
         ],
         "answer": 1,
         "why": "Part of the Mouseion research institution, the Great Library of Alexandria housed hundreds of thousands of papyrus scrolls."
@@ -1641,12 +1642,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "What color card does a soccer referee hold up to send a player off the field for a serious foul?",
         "choices": [
-          "Green",
           "Blue",
-          "Red",
-          "White"
+          "Green",
+          "White",
+          "Red"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Introduced at the 1970 World Cup inspired by traffic lights, yellow means caution and red means immediate dismissal."
       },
       {
@@ -1655,11 +1656,11 @@ window.TRIVIA_LADDERS = [
         "q": "What sweet breakfast syrup is tapped directly from the trunks of certain North American trees in early spring?",
         "choices": [
           "Corn syrup",
+          "Agave nectar",
           "Maple syrup",
-          "Molasses",
-          "Agave nectar"
+          "Molasses"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "It takes about 40 gallons of clear sugar-maple sap boiled down to yield 1 gallon of pure maple syrup."
       },
       {
@@ -1667,12 +1668,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What do you call a scientist who studies stars, planets, and galaxies outside Earth?",
         "choices": [
-          "Botanist",
           "Astronomer",
           "Geologist",
+          "Botanist",
           "Zoologist"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Astronomy comes from the Greek astron (\"star\") and nomos (\"law\" or \"arrangement\")."
       },
       {
@@ -1681,11 +1682,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which famous waterfall straddles the international border between New York State and Ontario, Canada?",
         "choices": [
           "Angel Falls",
-          "Victoria Falls",
           "Niagara Falls",
+          "Victoria Falls",
           "Iguazu Falls"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Niagara Falls consists of three cataracts—Horseshoe Falls, American Falls, and Bridal Veil Falls—draining Lake Erie into Lake Ontario."
       },
       {
@@ -1693,12 +1694,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "In the Back to the Future trilogy, what make of stainless-steel car does Doc Brown turn into a time machine?",
         "choices": [
-          "Corvette",
-          "DeLorean",
           "Mustang",
-          "Pontiac Firebird"
+          "Pontiac Firebird",
+          "Corvette",
+          "DeLorean"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "The gull-wing DeLorean DMC-12 needed to hit 88 miles per hour to activate the flux capacitor."
       },
       {
@@ -1706,12 +1707,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which Austrian city is celebrated as the classical music capital where Mozart, Beethoven, Haydn, and Schubert all lived and worked?",
         "choices": [
-          "Zurich",
           "Munich",
           "Vienna",
-          "Prague"
+          "Prague",
+          "Zurich"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Vienna was the seat of the Habsburg Empire and patronized generations of great European composers."
       },
       {
@@ -1719,12 +1720,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Who led the famous Carthaginian army—complete with war elephants—across the snowy Alps to invade Roman Italy in 218 BCE?",
         "choices": [
+          "Pyrrhus of Epirus",
           "Scipio Africanus",
           "Hannibal Barca",
-          "Pyrrhus of Epirus",
           "Attila"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Hannibal’s daring Alpine crossing caught Rome off guard during the Second Punic War."
       },
       {
@@ -1732,12 +1733,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Which English word meaning \"a secret or disguised way of writing\" comes from the Arabic word for \"zero\"?",
         "choices": [
-          "Code",
           "Cipher",
+          "Code",
           "Rune",
           "Glyph"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Both \"cipher\" and \"zero\" trace back to the Arabic sifr (\"empty\" or \"nothing\")."
       },
       {
@@ -1745,12 +1746,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Which French mother sauce is made by whisking clarified butter into warm egg yolks with a splash of lemon juice or reduction?",
         "choices": [
-          "Béchamel",
-          "Velouté",
           "Hollandaise",
-          "Espagnole"
+          "Béchamel",
+          "Espagnole",
+          "Velouté"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Hollandaise is an emulsion of butter and egg yolk, famous as the crowning sauce on Eggs Benedict."
       },
       {
@@ -1790,9 +1791,9 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What part of a plant grows underground to anchor it and absorb water and minerals?",
         "choices": [
-          "Petals",
-          "Roots",
           "Leaves",
+          "Roots",
+          "Petals",
           "Pollen"
         ],
         "answer": 1,
@@ -1803,8 +1804,8 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "What punctuation mark goes at the end of a direct question in English?",
         "choices": [
-          "Exclamation point (!)",
           "Period (.)",
+          "Exclamation point (!)",
           "Question mark (?)",
           "Comma (,)"
         ],
@@ -1816,12 +1817,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What is tofu made from?",
         "choices": [
-          "Rice flour",
           "Soy milk curds",
           "Almond paste",
+          "Rice flour",
           "Chickpeas"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "First made in China over 2,000 years ago, tofu is produced by coagulating soy milk and pressing the curds into blocks."
       },
       {
@@ -1842,10 +1843,10 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which German goldsmith and inventor introduced movable metal type printing to Europe in the 1450s?",
         "choices": [
-          "Martin Luther",
+          "Desiderius Erasmus",
           "Johannes Gutenberg",
           "Albrecht Dürer",
-          "Desiderius Erasmus"
+          "Martin Luther"
         ],
         "answer": 1,
         "why": "Gutenberg’s printing press in Mainz sparked an information revolution, starting with the 42-line Gutenberg Bible."
@@ -1853,27 +1854,27 @@ window.TRIVIA_LADDERS = [
       {
         "rung": 7,
         "topic": "Music",
-        "q": "Which country singer-songwriter wrote and recorded both \"Jolene\" and \"I Will Always Love You\" on the very same day in 1973?",
+        "q": "Which country singer-songwriter wrote and first recorded both \"Jolene\" and \"I Will Always Love You\"?",
         "choices": [
+          "Patsy Cline",
           "Loretta Lynn",
           "Tammy Wynette",
-          "Dolly Parton",
-          "Patsy Cline"
+          "Dolly Parton"
         ],
-        "answer": 2,
-        "why": "Dolly Parton wrote both classics in a single burst of inspiration; Whitney Houston later took \"I Will Always Love You\" to global heights."
+        "answer": 3,
+        "why": "Dolly Parton has said she wrote both songs on the same day. Whitney Houston later made \"I Will Always Love You\" a worldwide hit."
       },
       {
         "rung": 8,
         "topic": "Film",
         "q": "Which Alfred Hitchcock thriller features a famous crop-duster airplane chase and a climax atop Mount Rushmore?",
         "choices": [
-          "Vertigo",
-          "Rear Window",
+          "Psycho",
           "North by Northwest",
-          "Psycho"
+          "Rear Window",
+          "Vertigo"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Starring Cary Grant as a mistaken advertising executive on the run, North by Northwest (1959) is a blueprint for modern action thrillers."
       },
       {
@@ -1881,12 +1882,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which sea separates the Arabian Peninsula from northeastern Africa and connects to the Mediterranean via the Suez Canal?",
         "choices": [
-          "Black Sea",
-          "Caspian Sea",
           "Red Sea",
-          "Arabian Sea"
+          "Black Sea",
+          "Arabian Sea",
+          "Caspian Sea"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "The Red Sea runs from the Gulf of Suez down to the Bab-el-Mandeb strait."
       },
       {
@@ -1896,10 +1897,10 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Golgi apparatus",
           "Ribosome",
-          "Mitochondrion",
-          "Lysosome"
+          "Lysosome",
+          "Mitochondrion"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Mitochondria evolved from ancient symbiotic bacteria and replicate using their own maternally inherited mitochondrial DNA."
       }
     ]
@@ -1913,12 +1914,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Which white crystalline seasoning is chemically known as sodium chloride (NaCl)?",
         "choices": [
+          "Baking soda",
           "Cane sugar",
           "Table salt",
-          "Baking soda",
           "Black pepper"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Table salt is composed of equal parts sodium and chlorine ions and is essential to both cooking and human biology."
       },
       {
@@ -1926,12 +1927,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "In which sport do competitors swim, cycle, and run in immediate succession during a single race?",
         "choices": [
-          "Decathlon",
+          "Pentathlon",
           "Biathlon",
-          "Triathlon",
-          "Pentathlon"
+          "Decathlon",
+          "Triathlon"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "A triathlon combines swimming, road cycling, and distance running without stopping the clock between legs."
       },
       {
@@ -1941,8 +1942,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Bow",
           "Baton",
-          "Reed",
-          "Mallet"
+          "Mallet",
+          "Reed"
         ],
         "answer": 1,
         "why": "Conductors use a lightweight baton to make the beat visible to every musician across the stage."
@@ -1952,12 +1953,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which river flows through the heart of Egypt before emptying into the Mediterranean Sea?",
         "choices": [
-          "Congo River",
-          "Niger River",
           "Nile River",
-          "Zambezi River"
+          "Zambezi River",
+          "Congo River",
+          "Niger River"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "For thousands of years, the annual flooding of the Nile deposited rich black silt that sustained Egyptian civilization."
       },
       {
@@ -1966,9 +1967,9 @@ window.TRIVIA_LADDERS = [
         "q": "What is the hardest naturally occurring mineral on the Mohs hardness scale?",
         "choices": [
           "Quartz",
-          "Ruby",
+          "Topaz",
           "Diamond",
-          "Topaz"
+          "Ruby"
         ],
         "answer": 2,
         "why": "Pure carbon arranged in a rigid tetrahedral crystal lattice gives diamond a 10 out of 10 on the Mohs scale."
@@ -1978,12 +1979,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "What is the name of the fictional African nation ruled by T’Challa in Marvel’s Black Panther?",
         "choices": [
-          "Zamunda",
           "Wakanda",
           "Genovia",
-          "Latveria"
+          "Latveria",
+          "Zamunda"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Rich in the fictional metal vibranium, Wakanda debuted in comics in 1966 and onscreen in 2016."
       },
       {
@@ -1991,23 +1992,23 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which nurse became known as \"The Lady with the Lamp\" during the Crimean War and pioneered modern evidence-based nursing?",
         "choices": [
-          "Clara Barton",
-          "Florence Nightingale",
           "Mary Seacole",
-          "Edith Cavell"
+          "Florence Nightingale",
+          "Edith Cavell",
+          "Clara Barton"
         ],
         "answer": 1,
-        "why": "Florence Nightingale transformed hospital sanitation and even invented the polar-area pie chart to present medical statistics."
+        "why": "Florence Nightingale transformed hospital hygiene and used polar-area diagrams to show that most soldiers were dying of disease, not wounds."
       },
       {
         "rung": 8,
         "topic": "Language",
         "q": "In Greek mythology and modern English, what do we call a source of endless, futile labor—named after the king condemned to roll a boulder uphill forever?",
         "choices": [
-          "Tantalizing task",
           "Herculean task",
+          "Promethean task",
           "Sisyphean task",
-          "Promethean task"
+          "Tantalizing task"
         ],
         "answer": 2,
         "why": "King Sisyphus of Corinth was punished in Tartarus by having his boulder roll back to the bottom every time it neared the peak."
@@ -2018,11 +2019,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which sovereign island nation in the Indian Ocean sits east of Madagascar and was the only natural home of the extinct dodo bird?",
         "choices": [
           "Seychelles",
-          "Mauritius",
+          "Maldives",
           "Comoros",
-          "Maldives"
+          "Mauritius"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Dutch sailors encountered the flightless dodo on Mauritius in 1598; within a century the bird was extinct."
       },
       {
@@ -2030,12 +2031,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the name of the phenomenon where the frequency of a wave changes for an observer moving relative to its source (like a passing ambulance siren)?",
         "choices": [
-          "Coriolis effect",
-          "Doppler effect",
+          "Meissner effect",
           "Photoelectric effect",
-          "Meissner effect"
+          "Coriolis effect",
+          "Doppler effect"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Austrian physicist Christian Doppler first described how approaching waves bunch up (higher pitch) and receding waves stretch out (lower pitch) in 1842."
       }
     ]
@@ -2049,12 +2050,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What do caterpillars transform into after emerging from their chrysalis or cocoon?",
         "choices": [
-          "Dragonflies",
           "Butterflies or moths",
           "Ladybugs",
+          "Dragonflies",
           "Honeybees"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Through complete metamorphosis, a larva (caterpillar) reorganizes into a winged adult butterfly or moth."
       },
       {
@@ -2062,10 +2063,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which city is the capital of Japan?",
         "choices": [
-          "Kyoto",
           "Osaka",
+          "Sapporo",
           "Tokyo",
-          "Sapporo"
+          "Kyoto"
         ],
         "answer": 2,
         "why": "Formerly known as Edo, Tokyo became Japan’s imperial capital in 1868."
@@ -2075,10 +2076,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What nut is the primary ingredient in traditional marzipan?",
         "choices": [
-          "Walnut",
+          "Peanut",
           "Almond",
-          "Cashew",
-          "Peanut"
+          "Walnut",
+          "Cashew"
         ],
         "answer": 1,
         "why": "Marzipan is a smooth confection paste made from finely ground blanched almonds and sugar."
@@ -2088,10 +2089,10 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "In 1903, on the wind-swept dunes near Kitty Hawk, North Carolina, which two brothers made the first controlled, powered airplane flight?",
         "choices": [
-          "The Brothers Grimm",
+          "The Lumière brothers",
           "The Wright brothers",
-          "The Montgolfier brothers",
-          "The Lumière brothers"
+          "The Brothers Grimm",
+          "The Montgolfier brothers"
         ],
         "answer": 1,
         "why": "Orville and Wilbur Wright flew their Wright Flyer four times on December 17, 1903."
@@ -2101,12 +2102,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "In chess, which is the only piece on the board allowed to jump over other pieces during a normal move?",
         "choices": [
-          "Bishop",
-          "Rook",
           "Knight",
+          "Rook",
+          "Bishop",
           "Queen"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Moving in an L-shape (two squares one way and one square perpendicular), the knight hops over any intervening pieces."
       },
       {
@@ -2114,10 +2115,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which Swedish pop quartet won the 1974 Eurovision Song Contest with \"Waterloo\" and later inspired the musical Mamma Mia!?",
         "choices": [
-          "Roxette",
           "Ace of Base",
+          "A-ha",
           "ABBA",
-          "A-ha"
+          "Roxette"
         ],
         "answer": 2,
         "why": "Agnetha, Björn, Benny, and Anni-Frid combined their first initials to form ABBA."
@@ -2127,12 +2128,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Which 1939 epic set during the American Civil War still holds the record for the highest-grossing film in history when adjusted for inflation?",
         "choices": [
-          "Stagecoach",
-          "Gone with the Wind",
           "Mr. Smith Goes to Washington",
-          "Wuthering Heights"
+          "Wuthering Heights",
+          "Stagecoach",
+          "Gone with the Wind"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Starring Vivien Leigh and Clark Gable, Gone with the Wind won eight competitive Oscars."
       },
       {
@@ -2140,12 +2141,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "What is the linguistic term for a sentence that contains every single letter of the alphabet at least once, such as \"The quick brown fox jumps over the lazy dog\"?",
         "choices": [
+          "Isogram",
           "Acrostic",
           "Pangram",
-          "Isogram",
           "Syllogism"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "From the Greek pan gramma (\"every letter\"), pangrams are used to test keyboards and display typefaces."
       },
       {
@@ -2155,8 +2156,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Johannes Kepler",
           "Galileo Galilei",
-          "Giordano Bruno",
-          "Christiaan Huygens"
+          "Christiaan Huygens",
+          "Giordano Bruno"
         ],
         "answer": 1,
         "why": "Galileo’s discovery proved that not everything in the heavens orbited Earth; the four moons are still called the Galilean moons."
@@ -2164,15 +2165,15 @@ window.TRIVIA_LADDERS = [
       {
         "rung": 10,
         "topic": "History",
-        "q": "Which West African ruler of the Mali Empire made a famous 1324 pilgrimage to Mecca with so much gold that he destabilized the economy of Cairo for a decade?",
+        "q": "Which ruler of the Mali Empire made a famous 1324 pilgrimage to Mecca, giving away so much gold that its value in Cairo dropped for years?",
         "choices": [
-          "Sundiata Keita",
           "Askia the Great",
-          "Mansa Musa",
-          "Shaka Zulu"
+          "Sundiata Keita",
+          "Shaka Zulu",
+          "Mansa Musa"
         ],
-        "answer": 2,
-        "why": "Mansa Musa I ruled Mali at its peak and built famed mosques and libraries in Timbuktu."
+        "answer": 3,
+        "why": "Mansa Musa ruled Mali at its peak and funded famous mosques and centers of learning in Timbuktu."
       }
     ]
   },
@@ -2185,12 +2186,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "What is the opposite of the word \"ancient\"?",
         "choices": [
-          "Old",
           "Modern",
           "Rusty",
+          "Old",
           "Antique"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "While ancient refers to the distant past, modern describes the present or recent times."
       },
       {
@@ -2198,12 +2199,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Which dairy product is made by churning cream until the fat separates from the buttermilk?",
         "choices": [
-          "Yogurt",
-          "Butter",
           "Skim milk",
-          "Kefir"
+          "Yogurt",
+          "Kefir",
+          "Butter"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Agitation breaks the membranes around milkfat globules so they clump together into solid butter."
       },
       {
@@ -2224,10 +2225,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which US national park, located mostly in Wyoming, is home to the Old Faithful geyser?",
         "choices": [
-          "Yosemite",
-          "Yellowstone",
           "Grand Canyon",
-          "Glacier"
+          "Yellowstone",
+          "Glacier",
+          "Yosemite"
         ],
         "answer": 1,
         "why": "Established in 1872, Yellowstone was the world’s very first national park and contains over half of Earth’s active geysers."
@@ -2237,12 +2238,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "What is the highest of the four standard human singing voice types (above alto, tenor, and bass)?",
         "choices": [
-          "Baritone",
-          "Contralto",
           "Soprano",
-          "Falsetto"
+          "Falsetto",
+          "Baritone",
+          "Contralto"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Soprano comes from the Italian sopra (\"above\") and carries the highest vocal melody line."
       },
       {
@@ -2250,12 +2251,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "In cricket and baseball alike, what do you call the player who stands directly behind the batter or stumps to catch balls that pass by?",
         "choices": [
+          "Umpire / Referee",
           "Shortstop / Slip",
           "Catcher / Wicket-keeper",
-          "Pitcher / Bowler",
-          "Umpire / Referee"
+          "Pitcher / Bowler"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Baseball’s catcher and cricket’s wicket-keeper both wear padded gloves and crouched gear behind the striking zone."
       },
       {
@@ -2264,11 +2265,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which 1991 thriller starring Jodie Foster and Anthony Hopkins became only the third movie in history to sweep the \"Big Five\" Academy Awards?",
         "choices": [
           "Goodfellas",
-          "The Silence of the Lambs",
+          "Schindler’s List",
           "Unforgiven",
-          "Schindler’s List"
+          "The Silence of the Lambs"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "It joined It Happened One Night (1934) and One Flew Over the Cuckoo’s Nest (1975) in winning Picture, Director, Actor, Actress, and Screenplay."
       },
       {
@@ -2276,12 +2277,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which explorer led the first expedition to successfully circumnavigate the globe between 1519 and 1522 (completed by Juan Sebastián Elcano after the captain’s death in the Philippines)?",
         "choices": [
-          "Vasco da Gama",
           "Ferdinand Magellan",
+          "Vasco da Gama",
           "Bartolomeu Dias",
           "Francis Drake"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Magellan charted the strait at the tip of South America into the Pacific before Elcano brought the ship Victoria back to Spain."
       },
       {
@@ -2289,10 +2290,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What unit of electrical resistance is symbolized by the uppercase Greek letter omega (Ω)?",
         "choices": [
+          "Watt",
           "Volt",
-          "Ampere",
           "Ohm",
-          "Watt"
+          "Ampere"
         ],
         "answer": 2,
         "why": "Named after German physicist Georg Simon Ohm, who discovered that current equals voltage divided by resistance."
@@ -2304,8 +2305,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Quito, Ecuador",
           "La Paz, Bolivia",
-          "Bogotá, Colombia",
-          "Thimphu, Bhutan"
+          "Thimphu, Bhutan",
+          "Bogotá, Colombia"
         ],
         "answer": 1,
         "why": "While Sucre is Bolivia’s constitutional capital, La Paz serves as the seat of government high in the Altiplano."
@@ -2321,10 +2322,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which sense relies on your eardrums and inner ear?",
         "choices": [
+          "Taste",
           "Sight",
-          "Smell",
           "Hearing",
-          "Taste"
+          "Smell"
         ],
         "answer": 2,
         "why": "Sound waves vibrate the eardrum and tiny middle-ear bones, which the cochlea converts into nerve signals for hearing."
@@ -2347,12 +2348,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Which green herb is the star ingredient in classic Genovese pesto sauce?",
         "choices": [
-          "Rosemary",
-          "Sage",
           "Sweet basil",
-          "Dill"
+          "Dill",
+          "Rosemary",
+          "Sage"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Traditional Pesto alla Genovese crushes fresh basil leaves with pine nuts, garlic, Parmigiano-Reggiano, Pecorino, and olive oil."
       },
       {
@@ -2362,10 +2363,10 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Suez Canal",
           "Erie Canal",
-          "Panama Canal",
-          "Kiel Canal"
+          "Kiel Canal",
+          "Panama Canal"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Opened in 1914, the 51-mile Panama Canal lifts ships over the continental divide using a system of giant locks."
       },
       {
@@ -2373,12 +2374,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "In ancient Rome, what were the professional fighters who battled in arenas like the Colosseum called?",
         "choices": [
+          "Spartans",
           "Centurions",
           "Gladiators",
-          "Spartans",
           "Hoplites"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Gladiator comes from the gladius, the short Roman sword many of them wielded."
       },
       {
@@ -2387,11 +2388,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which 2019 South Korean black comedy thriller directed by Bong Joon-ho became the first non-English-language film to win the Academy Award for Best Picture?",
         "choices": [
           "Oldboy",
+          "Minari",
           "Train to Busan",
-          "Parasite",
-          "Minari"
+          "Parasite"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Parasite won four Oscars in 2020, including Best Picture and Best Director, after also winning the Cannes Palme d’Or."
       },
       {
@@ -2399,12 +2400,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Which everyday English word for a light rain coat was named after the Scottish chemist who patented waterproof rubberized fabric in 1823?",
         "choices": [
-          "Cardigan",
           "Mackintosh",
           "Wellington",
-          "Raglan"
+          "Raglan",
+          "Cardigan"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Charles Macintosh sandwiched liquid rubber between two layers of cloth, giving his name (with an added k) to the Mackintosh coat."
       },
       {
@@ -2412,10 +2413,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which baroque composer wrote The Four Seasons, a set of four violin concertos depicting Spring, Summer, Autumn, and Winter?",
         "choices": [
-          "Arcangelo Corelli",
-          "Antonio Vivaldi",
           "George Frideric Handel",
-          "Domenico Scarlatti"
+          "Antonio Vivaldi",
+          "Domenico Scarlatti",
+          "Arcangelo Corelli"
         ],
         "answer": 1,
         "why": "Known as \"The Red Priest\" for his flaming hair, Venetian virtuoso Antonio Vivaldi published The Four Seasons in 1725."
@@ -2425,12 +2426,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which vitamin is uniquely synthesized by the human skin when exposed to ultraviolet B (UVB) rays from sunlight?",
         "choices": [
-          "Vitamin A",
           "Vitamin C",
-          "Vitamin D",
-          "Vitamin K"
+          "Vitamin A",
+          "Vitamin K",
+          "Vitamin D"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Often nicknamed the \"sunshine vitamin,\" Vitamin D helps the body absorb calcium for strong bones."
       },
       {
@@ -2438,10 +2439,10 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which multilingual stone slab, discovered by French soldiers in Egypt in 1799, enabled Jean-François Champollion to finally decipher ancient Egyptian hieroglyphs?",
         "choices": [
-          "Behistun Inscription",
+          "Palermo Stone",
           "Rosetta Stone",
           "Cyrus Cylinder",
-          "Palermo Stone"
+          "Behistun Inscription"
         ],
         "answer": 1,
         "why": "Inscribed in 196 BCE with the same decree in Hieroglyphs, Demotic, and Ancient Greek, the Rosetta Stone unlocked ancient Egyptian writing."
@@ -2457,12 +2458,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What is the main ingredient in traditional hummus?",
         "choices": [
-          "Black beans",
           "Chickpeas (garbanzo beans)",
+          "Lima beans",
           "Red lentils",
-          "Lima beans"
+          "Black beans"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "In Arabic, hummus literally means \"chickpeas,\" which are blended with tahini, lemon juice, and garlic."
       },
       {
@@ -2470,10 +2471,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "What is the tallest mountain peak on Earth measured from sea level?",
         "choices": [
-          "Mont Blanc",
           "Mount Kilimanjaro",
+          "Mount Fuji",
           "Mount Everest",
-          "Mount Fuji"
+          "Mont Blanc"
         ],
         "answer": 2,
         "why": "Rising 8,848.86 meters (29,031.7 feet) in the Himalayas on the Nepal-Tibet border, Everest is Earth’s highest summit."
@@ -2483,10 +2484,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which brass instrument uses a long telescoping slide instead of valves to change pitch?",
         "choices": [
-          "Trumpet",
-          "Trombone",
           "French horn",
-          "Tuba"
+          "Trombone",
+          "Tuba",
+          "Trumpet"
         ],
         "answer": 1,
         "why": "Trombone means \"large trumpet\" in Italian; players extend and retract the slide across seven positions."
@@ -2496,12 +2497,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the chemical formula for carbon dioxide?",
         "choices": [
+          "H2O",
           "CO",
           "CO2",
-          "H2O",
           "O2"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "One carbon atom bonded to two oxygen atoms forms CO2."
       },
       {
@@ -2509,12 +2510,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "In Mary Shelley’s famous 1818 Gothic novel, who is Victor Frankenstein?",
         "choices": [
-          "The monster itself",
           "The scientist who creates the creature",
+          "The monster itself",
           "A vampire hunter",
           "A London detective"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Victor Frankenstein is the ambitious young scientist; his creation goes unnamed throughout the novel."
       },
       {
@@ -2535,12 +2536,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Which iconic silent-film comedian wore a tight coat, baggy pants, a bowler hat, and a toothbrush mustache as \"The Little Tramp\"?",
         "choices": [
-          "Buster Keaton",
+          "Stan Laurel",
           "Harold Lloyd",
-          "Charlie Chaplin",
-          "Stan Laurel"
+          "Buster Keaton",
+          "Charlie Chaplin"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Charlie Chaplin introduced The Tramp in 1914 and made him a global icon in classics like City Lights and The Gold Rush."
       },
       {
@@ -2548,25 +2549,25 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which Renaissance genius filled thousands of notebook pages with mirror-script sketches of flying machines, anatomy, and hydraulics alongside painting The Last Supper?",
         "choices": [
-          "Sandro Botticelli",
-          "Titian",
+          "Caravaggio",
           "Leonardo da Vinci",
-          "Caravaggio"
+          "Titian",
+          "Sandro Botticelli"
         ],
-        "answer": 2,
-        "why": "Left-handed Leonardo da Vinci wrote backward from right to left so his ink wouldn’t smudge."
+        "answer": 1,
+        "why": "Leonardo, who was left-handed, wrote much of his notes in mirror script, from right to left."
       },
       {
         "rung": 9,
         "topic": "Geography",
         "q": "Which tectonic fault line runs roughly 1,200 kilometers (750 miles) through California, marking the boundary between the Pacific and North American plates?",
         "choices": [
-          "New Madrid Fault",
-          "San Andreas Fault",
           "Cascadia Trench",
-          "Wasatch Fault"
+          "Wasatch Fault",
+          "San Andreas Fault",
+          "New Madrid Fault"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "The San Andreas Fault is a strike-slip boundary responsible for the 1906 San Francisco earthquake."
       },
       {
@@ -2574,12 +2575,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which element has the atomic number 1 and makes up roughly 75% of all normal matter in the universe by mass?",
         "choices": [
-          "Helium",
-          "Hydrogen",
+          "Carbon",
           "Lithium",
-          "Carbon"
+          "Helium",
+          "Hydrogen"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "With just one proton and one electron, hydrogen forged in the Big Bang fuels the stars through nuclear fusion."
       }
     ]
@@ -2593,12 +2594,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which flightless black-and-white birds are famous for waddling across the ice in Antarctica?",
         "choices": [
-          "Flamingos",
           "Penguins",
-          "Peacocks",
-          "Ostriches"
+          "Flamingos",
+          "Ostriches",
+          "Peacocks"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "While penguins are flightless in the air, their stiff flippers make them agile flyers underwater."
       },
       {
@@ -2606,10 +2607,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "What piece of equipment do rowers and kayakers pull through the water to move their boat forward?",
         "choices": [
-          "Rudder",
+          "Sail",
           "Oar or paddle",
-          "Anchor",
-          "Sail"
+          "Rudder",
+          "Anchor"
         ],
         "answer": 1,
         "why": "Rowers use oars mounted in oarlocks, while kayakers and canoeists hold free paddles."
@@ -2619,8 +2620,8 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "What is the capital city of Italy, home to the ancient Colosseum?",
         "choices": [
-          "Venice",
           "Milan",
+          "Venice",
           "Rome",
           "Florence"
         ],
@@ -2632,12 +2633,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What gives sourdough bread its characteristic tangy flavor and airy rise without commercial baker’s yeast?",
         "choices": [
-          "Vinegar and baking powder",
           "A fermented starter of wild yeast and lactic acid bacteria",
           "Buttermilk and soda",
-          "Lemon zest"
+          "Lemon zest",
+          "Vinegar and baking powder"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Wild yeasts lift the dough while friendly lactobacilli produce lactic and acetic acids that give sourdough its tang."
       },
       {
@@ -2646,12 +2647,12 @@ window.TRIVIA_LADDERS = [
         "q": "Which singer, born Farrokh Bulsara, was the charismatic frontman of the rock band Queen?",
         "choices": [
           "David Bowie",
-          "Freddie Mercury",
+          "Robert Plant",
           "Elton John",
-          "Robert Plant"
+          "Freddie Mercury"
         ],
-        "answer": 1,
-        "why": "With a four-octave vocal presence, Freddie Mercury wrote \"Bohemian Rhapsody\" and \"We Are the Champions.\""
+        "answer": 3,
+        "why": "Freddie Mercury wrote \"Bohemian Rhapsody\" and \"We Are the Champions\" for Queen."
       },
       {
         "rung": 6,
@@ -2660,10 +2661,10 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Al Pacino",
           "Robert De Niro",
-          "Marlon Brando",
-          "James Caan"
+          "James Caan",
+          "Marlon Brando"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Both Marlon Brando (in Part I) and Robert De Niro (in Part II) won Oscars for playing Vito Corleone at different ages."
       },
       {
@@ -2684,25 +2685,25 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which 1914 assassination in Sarajevo triggered the chain of alliance declarations that started World War I?",
         "choices": [
-          "Tsar Nicholas II",
           "Archduke Franz Ferdinand",
+          "Otto von Bismarck",
           "King Alexander I",
-          "Otto von Bismarck"
+          "Tsar Nicholas II"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "The assassination of Austro-Hungarian heir Archduke Franz Ferdinand and his wife Sophie on June 28, 1914 set off the July Crisis."
       },
       {
         "rung": 9,
         "topic": "Science",
-        "q": "What is the name of the hypothetical boundary surrounding a star where temperatures allow liquid water to exist on a planet’s surface?",
+        "q": "What is the name of the region around a star where temperatures could allow liquid water on a planet's surface?",
         "choices": [
-          "Van Allen belt",
-          "Kuiper belt",
+          "Lagrange point",
           "Circumstellar habitable (Goldilocks) zone",
-          "Lagrange point"
+          "Kuiper belt",
+          "Van Allen belt"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Nicknamed the Goldilocks zone because conditions are neither too hot nor too cold for liquid surface water."
       },
       {
@@ -2710,12 +2711,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which river passes through the greatest number of different sovereign countries (10 nations) on its journey from Germany’s Black Forest to the Black Sea?",
         "choices": [
-          "Rhine",
-          "Danube",
           "Mekong",
-          "Nile"
+          "Nile",
+          "Danube",
+          "Rhine"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "The Danube flows through or borders 10 countries and passes directly through four national capitals: Vienna, Bratislava, Budapest, and Belgrade."
       }
     ]
@@ -2729,10 +2730,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Which red fruit (botanically a berry, though cooked as a vegetable) is the base of ketchup and marinara sauce?",
         "choices": [
-          "Radish",
+          "Pomegranate",
           "Tomato",
           "Cranberry",
-          "Pomegranate"
+          "Radish"
         ],
         "answer": 1,
         "why": "Native to western South America, tomatoes became the backbone of marinara sauce and modern tomato ketchup."
@@ -2740,7 +2741,7 @@ window.TRIVIA_LADDERS = [
       {
         "rung": 2,
         "topic": "Science",
-        "q": "How many hours does it take for the Earth to complete one full rotation on its axis?",
+        "q": "About how many hours long is one day on Earth?",
         "choices": [
           "12 hours",
           "24 hours",
@@ -2748,7 +2749,7 @@ window.TRIVIA_LADDERS = [
           "365 hours"
         ],
         "answer": 1,
-        "why": "One solar day—one full turn of the Earth relative to the Sun—takes 24 hours."
+        "why": "One solar day, from noon to noon, averages 24 hours."
       },
       {
         "rung": 3,
@@ -2756,11 +2757,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which country is famous for maple leaves on its national flag?",
         "choices": [
           "Ireland",
+          "Switzerland",
           "Canada",
-          "Brazil",
-          "Switzerland"
+          "Brazil"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Canada adopted its red-and-white single maple leaf flag on February 15, 1965."
       },
       {
@@ -2768,12 +2769,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "In table tennis (ping-pong), how many points does a player normally need to win a single game (assuming at least a two-point lead)?",
         "choices": [
+          "7 points",
           "11 points",
           "15 points",
-          "25 points",
-          "7 points"
+          "25 points"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "In 2001, the International Table Tennis Federation lowered games from 21 points down to 11 to make matches faster and more exciting."
       },
       {
@@ -2781,12 +2782,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Which Greek poet is credited with composing the ancient epic poems The Iliad and The Odyssey?",
         "choices": [
-          "Sophocles",
           "Homer",
-          "Euripides",
-          "Aristophanes"
+          "Sophocles",
+          "Aristophanes",
+          "Euripides"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Homer’s two epics of the Trojan War and Odysseus’s ten-year voyage home stand at the dawn of Western literature."
       },
       {
@@ -2794,38 +2795,38 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which South African anti-apartheid leader spent 27 years in prison before becoming his country’s first Black president in 1994?",
         "choices": [
+          "Oliver Tambo",
           "Desmond Tutu",
-          "Nelson Mandela",
           "Steve Biko",
-          "Oliver Tambo"
+          "Nelson Mandela"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Released in 1990, Nelson Mandela won the 1993 Nobel Peace Prize and led South Africa’s peaceful transition to full democracy."
       },
       {
         "rung": 7,
         "topic": "Music",
-        "q": "Which American composer and bandleader wrote jazz standards like \"Take the 'A' Train\" (with Billy Strayhorn) and \"Mood Indigo\"?",
+        "q": "Which American composer and bandleader wrote the jazz standards \"Mood Indigo\" and \"Sophisticated Lady\"?",
         "choices": [
           "Count Basie",
-          "Duke Ellington",
           "Glenn Miller",
+          "Duke Ellington",
           "Benny Goodman"
         ],
-        "answer": 1,
-        "why": "Edward Kennedy \"Duke\" Ellington led his orchestra for over 50 years, starting at Harlem’s Cotton Club."
+        "answer": 2,
+        "why": "Edward Kennedy \"Duke\" Ellington led his orchestra for about 50 years and first became famous at Harlem's Cotton Club."
       },
       {
         "rung": 8,
         "topic": "Film",
         "q": "In 1927, which movie became the first feature-length motion picture with synchronized singing and spoken dialogue (\"Wait a minute, wait a minute, you ain’t heard nothin’ yet!\")?",
         "choices": [
-          "Sunrise",
-          "The Jazz Singer",
+          "The General",
           "Wings",
-          "The General"
+          "Sunrise",
+          "The Jazz Singer"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Starring Al Jolson, The Jazz Singer heralded the end of the silent era and the rise of the \"talkies.\""
       },
       {
@@ -2846,12 +2847,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which tiny European microstate is completely enclosed within the borders of Italy and claims to be the world’s oldest surviving sovereign republic (founded in 301 CE)?",
         "choices": [
-          "Andorra",
           "San Marino",
+          "Liechtenstein",
           "Monaco",
-          "Liechtenstein"
+          "Andorra"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Perched on Mount Titano, San Marino was founded by a Christian stonemason named Marinus in 301 CE."
       }
     ]
@@ -2865,10 +2866,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is a baby dog called?",
         "choices": [
-          "Kitten",
-          "Puppy",
           "Calf",
-          "Foal"
+          "Puppy",
+          "Foal",
+          "Kitten"
         ],
         "answer": 1,
         "why": "Puppy comes from the Old French poupée, meaning a little doll or plaything."
@@ -2891,12 +2892,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What breakfast dish is made by soaking slices of bread in beaten eggs and milk before frying them in a pan?",
         "choices": [
-          "Hash browns",
           "French toast",
           "Eggs Benedict",
+          "Hash browns",
           "Bagel"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Known in France as pain perdu (\"lost bread\") because it revives day-old bread."
       },
       {
@@ -2904,12 +2905,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which European city is famous for having winding canals and gondolas instead of cars in its historic center?",
         "choices": [
-          "Madrid",
-          "Venice",
+          "Athens",
           "Vienna",
-          "Athens"
+          "Venice",
+          "Madrid"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Built across 118 small islands in a shallow lagoon, Venice connects its neighborhoods with over 400 footbridges."
       },
       {
@@ -2918,11 +2919,11 @@ window.TRIVIA_LADDERS = [
         "q": "Who was the famous Queen of Ancient Egypt who allied with both Julius Caesar and Mark Antony?",
         "choices": [
           "Nefertiti",
-          "Hatshepsut",
           "Cleopatra VII",
+          "Hatshepsut",
           "Boudica"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Cleopatra VII Philopator was the last active ruler of the Ptolemaic Kingdom of Egypt before Rome annexed it in 30 BCE."
       },
       {
@@ -2943,12 +2944,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Which director is known for whimsical, meticulously symmetrical films like The Grand Budapest Hotel, Moonrise Kingdom, and Fantastic Mr. Fox?",
         "choices": [
-          "Tim Burton",
-          "Wes Anderson",
           "Guillermo del Toro",
-          "Spike Jonze"
+          "Tim Burton",
+          "Spike Jonze",
+          "Wes Anderson"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Wes Anderson’s signature visual style uses pastel palettes, deadpan humor, and centered planimetric framing."
       },
       {
@@ -2957,11 +2958,11 @@ window.TRIVIA_LADDERS = [
         "q": "What do we call a mild or indirect word substituted for one considered too harsh or blunt, such as saying \"passed away\" instead of \"died\"?",
         "choices": [
           "Hyperbole",
+          "Alliteration",
           "Euphemism",
-          "Litotes",
-          "Alliteration"
+          "Litotes"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Euphemism comes from the Greek euphēmismos, meaning \"use of words of good omen.\""
       },
       {
@@ -2969,12 +2970,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which British scientist discovered penicillin in 1928 after noticing that a mold contaminating a Petri dish killed the surrounding bacteria?",
         "choices": [
-          "Louis Pasteur",
           "Alexander Fleming",
+          "Edward Jenner",
           "Joseph Lister",
-          "Edward Jenner"
+          "Louis Pasteur"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Returning from vacation to his St. Mary’s Hospital lab, Fleming spotted Penicillium notatum dissolving Staphylococcus colonies."
       },
       {
@@ -2983,11 +2984,11 @@ window.TRIVIA_LADDERS = [
         "q": "In which 480 BCE naval battle did an outnumbered alliance of Greek city-states led by Themistocles lure and defeat the Persian fleet of King Xerxes I?",
         "choices": [
           "Battle of Marathon",
-          "Battle of Salamis",
+          "Battle of Actium",
           "Battle of Plataea",
-          "Battle of Actium"
+          "Battle of Salamis"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Fought in the narrow straits between Piraeus and Salamis Island, the Greek trireme victory turned the tide of the Second Persian Invasion."
       }
     ]
@@ -3001,12 +3002,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which direction on a compass points opposite to North?",
         "choices": [
-          "East",
-          "West",
+          "Northwest",
           "South",
-          "Northwest"
+          "West",
+          "East"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "North and South lie 180 degrees apart along Earth’s meridian lines."
       },
       {
@@ -3016,8 +3017,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Wheat",
           "Corn (maize)",
-          "Rice",
-          "Barley"
+          "Barley",
+          "Rice"
         ],
         "answer": 1,
         "why": "A tiny drop of water trapped inside the hard starch hull of a flint-corn kernel turns to steam when heated until it pops inside out."
@@ -3027,12 +3028,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "What surface is the sport of ice hockey played on?",
         "choices": [
-          "Grass",
-          "Clay",
           "Ice",
+          "Clay",
+          "Grass",
           "Sand"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Players skate on a sheet of frozen ice using curved sticks to shoot a vulcanized rubber puck."
       },
       {
@@ -3053,12 +3054,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "What is the name of the ring-bearing Hobbit played by Elijah Wood in The Lord of the Rings trilogy?",
         "choices": [
-          "Bilbo Baggins",
-          "Frodo Baggins",
           "Samwise Gamgee",
-          "Peregrin Took"
+          "Peregrin Took",
+          "Bilbo Baggins",
+          "Frodo Baggins"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Frodo inherits the One Ring from his cousin Bilbo and carries it to Mount Doom with Samwise Gamgee."
       },
       {
@@ -3066,36 +3067,36 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "What is the meaning of the Latin phrase \"Carpe diem,\" popularized by the Roman poet Horace?",
         "choices": [
-          "Buyer beware",
           "Seize the day",
-          "Time flies",
-          "In wine there is truth"
+          "Buyer beware",
+          "In wine there is truth",
+          "Time flies"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Horace wrote \"Carpe diem, quam minimum credula postero\"—\"Pluck the day, trusting as little as possible in the next.\""
       },
       {
         "rung": 7,
         "topic": "Music",
-        "q": "Which legendary cellist, born in Paris to Chinese parents, has won 19 Grammy Awards and recorded Bach’s six cello suites multiple times?",
+        "q": "Which famous cellist, born in Paris to Chinese parents, has recorded Bach's six cello suites three times?",
         "choices": [
           "Itzhak Perlman",
+          "Joshua Bell",
           "Yo-Yo Ma",
-          "Lang Lang",
-          "Joshua Bell"
+          "Lang Lang"
         ],
-        "answer": 1,
-        "why": "Yo-Yo Ma has performed around the globe since childhood and founded the Silkroad Ensemble."
+        "answer": 2,
+        "why": "Yo-Yo Ma has won many Grammy Awards and founded the Silkroad Ensemble."
       },
       {
         "rung": 8,
         "topic": "History",
         "q": "Which Native American woman accompanied the Lewis and Clark Expedition from North Dakota to the Pacific Ocean as an interpreter and guide?",
         "choices": [
-          "Pocahontas",
-          "Sacagawea",
           "Wilma Mankiller",
-          "Sarah Winnemucca"
+          "Sacagawea",
+          "Sarah Winnemucca",
+          "Pocahontas"
         ],
         "answer": 1,
         "why": "Carrying her infant son Jean Baptiste on her back, Lemhi Shoshone woman Sacagawea helped the Corps of Discovery negotiate for horses across the Rockies."
@@ -3105,12 +3106,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What is the name of the chemical reaction between amino acids and reducing sugars that gives seared steaks, toasted bread, and roasted coffee their brown crust and rich flavor?",
         "choices": [
+          "Saponification",
           "Pasteurization",
-          "Maillard reaction",
           "Fermentation",
-          "Saponification"
+          "Maillard reaction"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Named after French chemist Louis-Camille Maillard, who described the browning reaction in 1912."
       },
       {
@@ -3118,13 +3119,13 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the name of the bright supergiant star that marks the right shoulder (or left as viewed from Earth) of the constellation Orion and glows distinctly orange-red?",
         "choices": [
-          "Rigel",
-          "Betelgeuse",
           "Aldebaran",
-          "Antares"
+          "Antares",
+          "Rigel",
+          "Betelgeuse"
         ],
-        "answer": 1,
-        "why": "Betelgeuse is a massive red supergiant roughly 700 times the diameter of our Sun, while blue-white Rigel marks Orion’s opposite foot."
+        "answer": 3,
+        "why": "Betelgeuse is a red supergiant hundreds of times wider than the Sun, while blue-white Rigel marks Orion's opposite foot."
       }
     ]
   },
@@ -3143,19 +3144,19 @@ window.TRIVIA_LADDERS = [
           "400"
         ],
         "answer": 2,
-        "why": "Earth takes roughly 365.24 days to orbit the Sun, so regular years have 365 days and leap years add a 366th day every four years."
+        "why": "Earth takes about 365.24 days to orbit the Sun, so most years have 365 days and a leap year adds a 366th day about every four years."
       },
       {
         "rung": 2,
         "topic": "Food",
         "q": "Which hot beverage is brewed from roasted and ground beans and often topped with steamed milk in a latte?",
         "choices": [
-          "Apple cider",
           "Coffee",
+          "Apple cider",
           "Chamomile tea",
           "Lemonade"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "A caffè latte pairs one or two shots of rich espresso coffee with steamed milk."
       },
       {
@@ -3163,12 +3164,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "In fairy tales, which three words traditionally open the story?",
         "choices": [
-          "To be continued",
-          "Once upon a time",
           "In summary today",
-          "Happily ever after"
+          "Happily ever after",
+          "Once upon a time",
+          "To be continued"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "\"Once upon a time\" has opened English folktales since at least the 14th century."
       },
       {
@@ -3176,9 +3177,9 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which giant coral ecosystem off the northeast coast of Australia is the largest living structure on Earth?",
         "choices": [
-          "Florida Keys",
-          "Great Barrier Reef",
           "Galápagos Marine Reserve",
+          "Great Barrier Reef",
+          "Florida Keys",
           "Belize Barrier Reef"
         ],
         "answer": 1,
@@ -3189,12 +3190,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "Which Jamaican sprinter holds the men’s world records in both the 100-meter (9.58s) and 200-meter (19.19s) dashes?",
         "choices": [
-          "Carl Lewis",
           "Usain Bolt",
           "Michael Johnson",
-          "Yohan Blake"
+          "Yohan Blake",
+          "Carl Lewis"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Usain Bolt set both world records at the 2009 World Championships in Berlin and won eight Olympic gold medals."
       },
       {
@@ -3204,10 +3205,10 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Nashville",
           "Memphis",
-          "New Orleans",
-          "Austin"
+          "Austin",
+          "New Orleans"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "New Orleans blended ragtime, blues, brass band marches, and Afro-Caribbean rhythms into early jazz."
       },
       {
@@ -3215,9 +3216,9 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which wall across northern Britain was ordered built in 122 CE by its namesake Roman Emperor to mark the northern frontier of the Roman Empire?",
         "choices": [
-          "Antonine Wall",
-          "Hadrian’s Wall",
           "Offa’s Dyke",
+          "Hadrian’s Wall",
+          "Antonine Wall",
           "Aurelian Walls"
         ],
         "answer": 1,
@@ -3229,11 +3230,11 @@ window.TRIVIA_LADDERS = [
         "q": "Who directed and co-wrote the 1994 crime film Pulp Fiction, winning the Palme d’Or at Cannes and an Oscar for Best Original Screenplay?",
         "choices": [
           "Coen Brothers",
-          "Quentin Tarantino",
           "David Fincher",
+          "Quentin Tarantino",
           "Paul Thomas Anderson"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Quentin Tarantino wove three nonlinear Los Angeles stories together with Roger Avary."
       },
       {
@@ -3241,8 +3242,8 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "What is the name of the imaginary line at approximately 180° longitude in the middle of the Pacific Ocean where crossing westward advances the calendar by one full day?",
         "choices": [
-          "Prime Meridian",
           "Tropic of Capricorn",
+          "Prime Meridian",
           "International Date Line",
           "Arctic Circle"
         ],
@@ -3254,12 +3255,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which Austrian monk discovered the fundamental laws of genetic inheritance in the 1850s and 1860s by crossbreeding nearly 29,000 pea plants in his monastery garden?",
         "choices": [
-          "Charles Darwin",
           "Gregor Mendel",
           "Thomas Hunt Morgan",
+          "Charles Darwin",
           "Alfred Russel Wallace"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Gregor Mendel identified dominant and recessive traits in Brno long before chromosomes or DNA were discovered."
       }
     ]
@@ -3287,11 +3288,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which continent lies at the very bottom of the globe, surrounding the South Pole?",
         "choices": [
           "Europe",
-          "Antarctica",
+          "North America",
           "Asia",
-          "North America"
+          "Antarctica"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Antarctica is Earth’s southernmost continent, containing about 90% of the world’s ice."
       },
       {
@@ -3299,12 +3300,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What liquid metal was historically used inside glass thermometers because it expands evenly with temperature?",
         "choices": [
-          "Iron",
-          "Copper",
+          "Silver",
           "Mercury",
-          "Silver"
+          "Copper",
+          "Iron"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Mercury remains liquid across a wide range of temperatures, though modern household thermometers now use safe alcohol or digital sensors."
       },
       {
@@ -3312,12 +3313,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Croissants and baguettes are iconic baked goods associated with which country?",
         "choices": [
-          "France",
           "Germany",
+          "Greece",
           "Russia",
-          "Greece"
+          "France"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "While the crescent shape traces back to Austrian kipferl, French bakers perfected the flaky laminated puff pastry croissant and crisp baguette."
       },
       {
@@ -3325,25 +3326,25 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "In Singin’ in the Rain (1952), which actor-dancer performs the joyful title song while splashing through puddles with an umbrella?",
         "choices": [
+          "Donald O’Connor",
           "Fred Astaire",
           "Gene Kelly",
-          "Donald O’Connor",
           "Cary Grant"
         ],
-        "answer": 1,
-        "why": "Gene Kelly co-directed and choreographed the number, filming the rain sequence despite running a high fever."
+        "answer": 2,
+        "why": "Gene Kelly also co-directed the film and choreographed its dance numbers."
       },
       {
         "rung": 6,
         "topic": "History",
         "q": "Which American civil rights hero refused to give up her seat on a segregated bus in Montgomery, Alabama, on December 1, 1955?",
         "choices": [
-          "Harriet Tubman",
-          "Sojourner Truth",
           "Rosa Parks",
-          "Coretta Scott King"
+          "Harriet Tubman",
+          "Coretta Scott King",
+          "Sojourner Truth"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Rosa Parks’s courageous stand sparked the 381-day Montgomery Bus Boycott and a Supreme Court ruling ending bus segregation."
       },
       {
@@ -3353,8 +3354,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Brobdingnag",
           "Lilliput",
-          "Laputa",
-          "Utopia"
+          "Utopia",
+          "Laputa"
         ],
         "answer": 1,
         "why": "Swift’s 1726 satire gave English the adjective \"Lilliputian,\" meaning tiny or petty."
@@ -3364,26 +3365,26 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which Russian composer wrote the beloved Christmas ballet The Nutcracker as well as Swan Lake and Sleeping Beauty?",
         "choices": [
-          "Igor Stravinsky",
           "Pyotr Ilyich Tchaikovsky",
+          "Igor Stravinsky",
           "Sergei Prokofiev",
           "Dmitri Shostakovich"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Tchaikovsky premiered The Nutcracker in St. Petersburg in December 1892, showcasing the silvery sound of the newly invented celesta."
       },
       {
         "rung": 9,
         "topic": "Geography",
-        "q": "Which country has more natural lakes than the rest of the world combined (over 60% of the planet’s lakes)?",
+        "q": "Which country holds more than half of the world's larger lakes?",
         "choices": [
+          "Brazil",
           "Finland",
-          "Canada",
           "Russia",
-          "Brazil"
+          "Canada"
         ],
-        "answer": 1,
-        "why": "Retreating Ice Age glaciers carved over 879,000 lakes across the hard bedrock of the Canadian Shield."
+        "answer": 3,
+        "why": "A 2016 global survey put about 62% of the world's lakes larger than 10 hectares in Canada, many carved by Ice Age glaciers."
       },
       {
         "rung": 10,
@@ -3391,11 +3392,11 @@ window.TRIVIA_LADDERS = [
         "q": "What is the name of the absolute zero temperature scale whose units match the size of degrees Celsius, starting at 0 K (-273.15°C)?",
         "choices": [
           "Rankine scale",
-          "Kelvin scale",
           "Réaumur scale",
+          "Kelvin scale",
           "Fahrenheit scale"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Named after physicist William Thomson, 1st Baron Kelvin, 0 Kelvin marks the theoretical point where thermal motion ceases."
       }
     ]
@@ -3422,12 +3423,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What do magnets have two of—one at each end—that either attract or repel other magnets?",
         "choices": [
+          "Batteries",
           "Wings",
           "Poles (North and South)",
-          "Batteries",
           "Mirrors"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Every magnet has a north pole and a south pole; opposite poles attract while like poles repel."
       },
       {
@@ -3435,12 +3436,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which percussion instrument consists of wooden or metal bars struck with mallets and begins with the letter X?",
         "choices": [
-          "Snare drum",
           "Xylophone",
+          "Snare drum",
           "Tambourine",
           "Triangle"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Xylophone comes from Greek words meaning \"wood\" (xylon) and \"sound\" (phōnē)."
       },
       {
@@ -3448,10 +3449,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "In which city is the famous Sydney Opera House, with its white sail-shaped roof shells, located?",
         "choices": [
-          "Melbourne",
-          "Sydney",
           "Auckland",
-          "Brisbane"
+          "Sydney",
+          "Brisbane",
+          "Melbourne"
         ],
         "answer": 1,
         "why": "Designed by Danish architect Jørn Utzon, the Sydney Opera House sits on Bennelong Point in Sydney Harbour, Australia."
@@ -3461,12 +3462,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which trade route network connected China and the Far East with the Mediterranean world for over 1,500 years, named after a prized Chinese fabric?",
         "choices": [
-          "Amber Road",
-          "Silk Road",
+          "Incense Route",
           "Spice Trail",
-          "Incense Route"
+          "Amber Road",
+          "Silk Road"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Caravans traveled the Silk Road carrying silk, porcelain, paper, spices, and ideas across Eurasia."
       },
       {
@@ -3474,12 +3475,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Who wrote the classic American novel To Kill a Mockingbird, published in 1960?",
         "choices": [
+          "Carson McCullers",
           "Flannery O’Connor",
-          "Harper Lee",
           "Eudora Welty",
-          "Carson McCullers"
+          "Harper Lee"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Nelle Harper Lee won the Pulitzer Prize for her story of young Scout Finch and her lawyer father Atticus in Alabama."
       },
       {
@@ -3487,10 +3488,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "In which stadium in New York City—nicknamed \"The House That Ruth Built\"—did Babe Ruth, Lou Gehrig, and Joe DiMaggio play home games?",
         "choices": [
-          "Fenway Park",
+          "Ebbets Field",
           "Wrigley Field",
           "Yankee Stadium",
-          "Ebbets Field"
+          "Fenway Park"
         ],
         "answer": 2,
         "why": "Opened in the Bronx in 1923, the original Yankee Stadium was funded largely by the huge crowds Babe Ruth drew."
@@ -3500,12 +3501,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Which legendary Italian composer created the whistling theme and soaring score for The Good, the Bad and the Ugly (1966)?",
         "choices": [
-          "Nino Rota",
           "Ennio Morricone",
           "Giorgio Moroder",
+          "Nino Rota",
           "Nicola Piovani"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Ennio Morricone scored over 400 films, turning Sergio Leone’s Spaghetti Westerns into sonic icons."
       },
       {
@@ -3515,11 +3516,11 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Shooting stars",
           "Northern Lights",
-          "Zodiacal light",
-          "Sun dogs"
+          "Sun dogs",
+          "Zodiacal light"
         ],
         "answer": 1,
-        "why": "Galileo coined Aurora Borealis in 1619 after the Roman goddess of the dawn and the Greek name for the north wind."
+        "why": "The name means \"dawn of the north,\" after Aurora, the Roman goddess of the dawn, and Boreas, the Greek north wind."
       },
       {
         "rung": 10,
@@ -3527,11 +3528,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which pre-Columbian Mesoamerican civilization developed a sophisticated written hieroglyphic script and used the concept of zero in their Long Count calendar centuries before Europe?",
         "choices": [
           "Inca",
-          "Maya",
           "Toltec",
+          "Maya",
           "Zapotec"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Classic Maya scribes independently invented a shell-shaped symbol for zero by the 4th century CE and recorded detailed astronomical tables."
       }
     ]
@@ -3545,12 +3546,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What do humans breathe in from the air to stay alive?",
         "choices": [
-          "Helium",
-          "Oxygen",
           "Neon",
-          "Steam"
+          "Steam",
+          "Helium",
+          "Oxygen"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Air is about 78% nitrogen and 21% oxygen; our lungs transfer that oxygen into the bloodstream to power our cells."
       },
       {
@@ -3558,10 +3559,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which famous tower in Italy leans to one side because its foundation settled in soft soil during construction?",
         "choices": [
-          "Eiffel Tower",
+          "CN Tower",
           "Leaning Tower of Pisa",
-          "Tower of London",
-          "CN Tower"
+          "Eiffel Tower",
+          "Tower of London"
         ],
         "answer": 1,
         "why": "Begun in 1173 as the freestanding bell tower of Pisa Cathedral, it started tilting before builders even reached the third floor."
@@ -3569,14 +3570,14 @@ window.TRIVIA_LADDERS = [
       {
         "rung": 3,
         "topic": "Sport",
-        "q": "What piece of protective gear must a batter in cricket or baseball, a cyclist, and an American football player all wear on their head?",
+        "q": "Which piece of protective gear do baseball batters, cyclists and American football players wear on their heads?",
         "choices": [
-          "Shin guard",
           "Helmet",
           "Goggles",
+          "Shin guard",
           "Life vest"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Hard-shell helmets absorb impact energy to protect the skull and brain."
       },
       {
@@ -3584,12 +3585,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Which Mexican dish consists of a folded or rolled tortilla filled with seasoned meats, beans, or vegetables?",
         "choices": [
-          "Paella",
           "Taco",
+          "Paella",
           "Pierogi",
           "Risotto"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Corn and flour tortillas form the wrap for tacos, burritos, and enchiladas across Mexican cuisine."
       },
       {
@@ -3598,9 +3599,9 @@ window.TRIVIA_LADDERS = [
         "q": "In the Harry Potter series, what is the name of the school of witchcraft and wizardry that Harry attends?",
         "choices": [
           "Beauxbatons",
-          "Durmstrang",
+          "Ilvermorny",
           "Hogwarts",
-          "Ilvermorny"
+          "Durmstrang"
         ],
         "answer": 2,
         "why": "Hogwarts School of Witchcraft and Wizardry sits in the Scottish Highlands and divides students into four houses."
@@ -3625,8 +3626,8 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Meryl Streep",
           "Katharine Hepburn",
-          "Bette Davis",
-          "Ingrid Bergman"
+          "Ingrid Bergman",
+          "Bette Davis"
         ],
         "answer": 1,
         "why": "Katharine Hepburn won four Best Actress Oscars between 1934 and 1982 across a 60-year Hollywood career."
@@ -3636,12 +3637,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "In 1922, which British archaeologist discovered the nearly intact tomb of the boy pharaoh Tutankhamun in Egypt’s Valley of the Kings?",
         "choices": [
-          "Arthur Evans",
-          "Howard Carter",
           "Heinrich Schliemann",
-          "Flinders Petrie"
+          "Flinders Petrie",
+          "Arthur Evans",
+          "Howard Carter"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Peering inside by candlelight when Lord Carnarvon asked if he saw anything, Howard Carter replied, \"Yes, wonderful things!\""
       },
       {
@@ -3649,10 +3650,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which island nation in the North Atlantic sits directly atop the Mid-Atlantic Ridge where the North American and Eurasian tectonic plates are pulling apart?",
         "choices": [
-          "Ireland",
+          "Malta",
           "Iceland",
           "Faroe Islands",
-          "Malta"
+          "Ireland"
         ],
         "answer": 1,
         "why": "At Thingvellir National Park in Iceland, you can walk directly down the rift valley between the two diverging continents."
@@ -3662,12 +3663,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the name of the physical constant (approximately 6.626 × 10⁻³⁴ joule-seconds) that links the energy of a photon to its electromagnetic frequency?",
         "choices": [
-          "Avogadro’s number",
-          "Boltzmann constant",
           "Planck’s constant",
-          "Faraday constant"
+          "Faraday constant",
+          "Boltzmann constant",
+          "Avogadro’s number"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Max Planck introduced the constant h in 1900 (E = hf), showing that energy is emitted in discrete packets called quanta."
       }
     ]
@@ -3682,11 +3683,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which of these words is a synonym for \"joyful\"?",
         "choices": [
           "Angry",
+          "Hungry",
           "Happy",
-          "Sleepy",
-          "Hungry"
+          "Sleepy"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Synonyms are words with the same or very similar meanings, like joyful, happy, and cheerful."
       },
       {
@@ -3694,12 +3695,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "What do you call dried grapes?",
         "choices": [
-          "Prunes",
-          "Raisins",
           "Dates",
-          "Figs"
+          "Prunes",
+          "Figs",
+          "Raisins"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "When grapes are dried in the sun or in dehydrators, their sugars concentrate into sweet raisins (prunes are dried plums)."
       },
       {
@@ -3707,12 +3708,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which large ringed or striped cat is the biggest wild member of the feline family?",
         "choices": [
-          "Cheetah",
-          "Lynx",
+          "Ocelot",
           "Tiger",
-          "Ocelot"
+          "Cheetah",
+          "Lynx"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Adult Siberian and Bengal tigers are the largest wild cats on Earth."
       },
       {
@@ -3720,12 +3721,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which iconic guitarist and singer became known as \"The King of Rock and Roll\" with hits like \"Hound Dog\" and \"Jailhouse Rock\"?",
         "choices": [
-          "Chuck Berry",
           "Buddy Holly",
-          "Elvis Presley",
-          "Johnny Cash"
+          "Johnny Cash",
+          "Chuck Berry",
+          "Elvis Presley"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "From Tupelo, Mississippi, and Memphis’s Sun Studio, Elvis Presley brought rock and roll into the global mainstream in the 1950s."
       },
       {
@@ -3734,11 +3735,11 @@ window.TRIVIA_LADDERS = [
         "q": "Which two South American countries share the southern tip of the continent, an area known as Patagonia and Tierra del Fuego?",
         "choices": [
           "Peru and Bolivia",
-          "Chile and Argentina",
           "Brazil and Uruguay",
+          "Chile and Argentina",
           "Colombia and Venezuela"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "The Andes Mountains divide Patagonia between western Chile and eastern Argentina all the way down to Cape Horn."
       },
       {
@@ -3746,12 +3747,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "In chess, what is the special move called in which the king moves two squares toward a rook and that rook hops over to the square the king crossed?",
         "choices": [
-          "En passant",
           "Castling",
+          "En passant",
           "Forking",
           "Zugzwang"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Castling is the only move in chess where a player moves two pieces at once, tucking the king to safety and activating the rook."
       },
       {
@@ -3765,7 +3766,7 @@ window.TRIVIA_LADDERS = [
           "House Divided Speech"
         ],
         "answer": 1,
-        "why": "In just 272 words spoken at the dedication of the Soldiers’ National Cemetery in Gettysburg, Lincoln redefined the American Civil War."
+        "why": "In about 270 words, spoken at the dedication of the Soldiers' National Cemetery in Gettysburg, Lincoln redefined the purpose of the Civil War."
       },
       {
         "rung": 8,
@@ -3786,11 +3787,11 @@ window.TRIVIA_LADDERS = [
         "q": "Protected European designation rules dictate that true sparkling \"Champagne\" can only come from the Champagne region of France; what is the corresponding Italian sparkling wine made primarily from the Glera grape in Veneto and Friuli?",
         "choices": [
           "Chianti",
-          "Prosecco",
           "Barolo",
-          "Amarone"
+          "Amarone",
+          "Prosecco"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Produced across northeastern Italy mostly via the tank (Charmat) method, Prosecco is crisp, aromatic, and bubbly."
       },
       {
@@ -3798,12 +3799,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which spacecraft, launched by NASA in September 1977, became the first human-made object in history to cross the heliopause and enter interstellar space in 2012?",
         "choices": [
-          "Pioneer 10",
           "Voyager 1",
-          "New Horizons",
-          "Cassini"
+          "Cassini",
+          "Pioneer 10",
+          "New Horizons"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Carrying the Golden Record of Earth’s sounds and greetings, Voyager 1 is now more than 24 billion kilometers from home."
       }
     ]
@@ -3817,10 +3818,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which ocean is the largest and deepest on Earth?",
         "choices": [
+          "Arctic Ocean",
           "Atlantic Ocean",
-          "Indian Ocean",
           "Pacific Ocean",
-          "Arctic Ocean"
+          "Indian Ocean"
         ],
         "answer": 2,
         "why": "Covering more than 30% of Earth’s entire surface, the Pacific Ocean is larger than all of Earth’s landmasses combined."
@@ -3830,26 +3831,26 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the solid state of water called?",
         "choices": [
-          "Steam",
-          "Ice",
+          "Fog",
           "Dew",
-          "Fog"
+          "Steam",
+          "Ice"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "When water freezes into ice, its molecules lock into a hexagonal crystal lattice that is less dense than liquid water—which is why ice cubes float."
       },
       {
         "rung": 3,
         "topic": "Food",
-        "q": "Which sweet spread did bees produce that never spoils—even when archaeologists found 3,000-year-old jars of it in Egyptian tombs?",
+        "q": "Which sweet food made by bees can last for thousands of years when sealed?",
         "choices": [
-          "Cream cheese",
-          "Pure honey",
+          "Honey",
+          "Strawberry jam",
           "Peanut butter",
-          "Strawberry jam"
+          "Cream cheese"
         ],
-        "answer": 1,
-        "why": "Low moisture and natural acidity make sealed pure honey inhospitable to bacteria and spoilage."
+        "answer": 0,
+        "why": "Low moisture and natural acidity make sealed honey very hard for bacteria to spoil."
       },
       {
         "rung": 4,
@@ -3869,12 +3870,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Which 1993 Steven Spielberg adventure film brought cloned dinosaurs to life on the fictional island of Isla Nublar?",
         "choices": [
-          "The Lost World",
           "King Kong",
           "Jurassic Park",
-          "Godzilla"
+          "Godzilla",
+          "The Lost World"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Based on Michael Crichton’s novel, Jurassic Park combined Stan Winston’s animatronics with groundbreaking CGI."
       },
       {
@@ -3882,12 +3883,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Music",
         "q": "Which woodwind instrument made of brass was invented in the 1840s by Belgian instrument maker Adolphe Sax?",
         "choices": [
-          "Clarinet",
           "Saxophone",
           "Cornet",
+          "Clarinet",
           "Sousaphone"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Even though its body is made of brass, the saxophone uses a single wooden cane reed, classifying it as a woodwind."
       },
       {
@@ -3895,10 +3896,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Which epic Anglo-Saxon poem, the oldest surviving long poem in Old English, tells of a Geatish hero who battles the monster Grendel, Grendel’s mother, and a dragon?",
         "choices": [
-          "The Canterbury Tales",
-          "Beowulf",
           "Sir Gawain and the Green Knight",
-          "Paradise Lost"
+          "Beowulf",
+          "Paradise Lost",
+          "The Canterbury Tales"
         ],
         "answer": 1,
         "why": "Preserved in a single medieval manuscript that narrowly survived a 1731 fire, Beowulf dates back more than a thousand years."
@@ -3908,12 +3909,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which famous ancient trade city in southern Jordan—carved directly into rose-red sandstone cliffs by the Nabataeans—is nicknamed the \"Rose City\"?",
         "choices": [
-          "Palmyra",
-          "Petra",
+          "Carthage",
           "Persepolis",
-          "Carthage"
+          "Palmyra",
+          "Petra"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Petra’s iconic rock-cut facade Al-Khazneh (\"The Treasury\") and ingenious water-conduit systems made it a thriving desert crossroads."
       },
       {
@@ -3921,12 +3922,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "What is the name of the double-helix molecule whose structure was famously solved in 1953 by Watson, Crick, Wilkins, and Rosalind Franklin’s X-ray diffraction Photo 51?",
         "choices": [
-          "Adenosine triphosphate (ATP)",
-          "Deoxyribonucleic acid (DNA)",
+          "Insulin",
           "Hemoglobin",
-          "Insulin"
+          "Deoxyribonucleic acid (DNA)",
+          "Adenosine triphosphate (ATP)"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Rosalind Franklin’s crystal clear X-ray image Photo 51 provided the key geometric proof of DNA’s double-helix staircase."
       },
       {
@@ -3934,12 +3935,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Geography",
         "q": "Which body of water in Central Asia, shrinking dramatically since the 1960s after the Amu Darya and Syr Darya rivers were diverted for irrigation, was once the fourth-largest lake in the world?",
         "choices": [
+          "Dead Sea",
           "Lake Baikal",
           "Aral Sea",
-          "Lake Balkhash",
-          "Dead Sea"
+          "Lake Balkhash"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Straddling Kazakhstan and Uzbekistan, the Aral Sea’s retreat left fishing boats stranded miles across dry desert sand."
       }
     ]
@@ -3953,12 +3954,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Sport",
         "q": "What piece of footwear with blades on the bottom do figure skaters wear to glide on an ice rink?",
         "choices": [
-          "Rollerblades",
           "Ice skates",
           "Flip-flops",
-          "Snowshoes"
+          "Snowshoes",
+          "Rollerblades"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "Figure skates feature a curved steel blade with serrated toe picks at the front for jumps and spins."
       },
       {
@@ -3966,12 +3967,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Language",
         "q": "Which vowel comes first in the English alphabet?",
         "choices": [
-          "E",
-          "I",
+          "O",
           "A",
-          "O"
+          "I",
+          "E"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "A is both the very first letter and the first vowel of the Latin and English alphabets."
       },
       {
@@ -3981,10 +3982,10 @@ window.TRIVIA_LADDERS = [
         "choices": [
           "Chicago",
           "Boston",
-          "New York City",
-          "Los Angeles"
+          "Los Angeles",
+          "New York City"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Sports writer John J. Fitz Gerald popularized \"The Big Apple\" for New York City in the 1920s, and jazz musicians made it famous."
       },
       {
@@ -3992,10 +3993,10 @@ window.TRIVIA_LADDERS = [
         "topic": "Science",
         "q": "Which nocturnal flying mammals use echolocation (bouncing high-pitched sound waves off objects) to navigate and catch insects in the dark?",
         "choices": [
-          "Owls",
+          "Sugar gliders",
           "Bats",
-          "Flying squirrels",
-          "Sugar gliders"
+          "Owls",
+          "Flying squirrels"
         ],
         "answer": 1,
         "why": "Bats are the only mammals capable of sustained true flight, and most microbats hunt using ultrasonic echolocation."
@@ -4005,12 +4006,12 @@ window.TRIVIA_LADDERS = [
         "topic": "Food",
         "q": "Which classic Spanish rice dish from Valencia is cooked in a wide, shallow two-handled pan and golden-tinted with saffron?",
         "choices": [
-          "Jambalaya",
-          "Biryani",
           "Paella",
-          "Couscous"
+          "Couscous",
+          "Jambalaya",
+          "Biryani"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Paella takes its name from the Valencian word for the wide shallow pan used to develop its crispy toasted bottom crust (socarrat)."
       },
       {
@@ -4018,25 +4019,25 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which medieval Venetian merchant and traveler spent 17 years in China at the court of Mongol ruler Kublai Khan and dictated his famous travelogue in 1298?",
         "choices": [
+          "Amerigo Vespucci",
           "Ibn Battuta",
           "Marco Polo",
-          "Amerigo Vespucci",
           "Leif Erikson"
         ],
-        "answer": 1,
-        "why": "The Travels of Marco Polo introduced medieval Europeans to paper money, coal, eyeglasses, and the scale of Asia."
+        "answer": 2,
+        "why": "The Travels of Marco Polo showed medieval Europeans paper money, burning coal and the sheer size of Asia."
       },
       {
         "rung": 7,
         "topic": "Music",
         "q": "In which city in England did John Lennon, Paul McCartney, George Harrison, and Ringo Starr grow up and form The Beatles?",
         "choices": [
-          "Manchester",
           "Birmingham",
-          "Liverpool",
-          "Sheffield"
+          "Sheffield",
+          "Manchester",
+          "Liverpool"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Honing their craft at Liverpool’s Cavern Club and in Hamburg, the \"Fab Four\" put Merseybeat on the world map."
       },
       {
@@ -4044,8 +4045,8 @@ window.TRIVIA_LADDERS = [
         "topic": "Film",
         "q": "Which 1962 historical epic directed by David Lean—starring Peter O’Toole in the title role—famously cuts from a man blowing out a match directly to a desert sunrise?",
         "choices": [
-          "Bridge on the River Kwai",
           "Doctor Zhivago",
+          "Bridge on the River Kwai",
           "Lawrence of Arabia",
           "Ben-Hur"
         ],
@@ -4058,11 +4059,11 @@ window.TRIVIA_LADDERS = [
         "q": "What is the name of the geological supercontinent that assembled around 335 million years ago and began breaking apart around 200 million years ago into today’s continents?",
         "choices": [
           "Gondwana",
+          "Rodinia",
           "Laurasia",
-          "Pangaea",
-          "Rodinia"
+          "Pangaea"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Coined by Alfred Wegener from Greek for \"all Earth,\" Pangaea united nearly all of Earth’s landmass into one giant continent."
       },
       {
@@ -4070,12 +4071,12 @@ window.TRIVIA_LADDERS = [
         "topic": "History",
         "q": "Which 1815 battle in present-day Belgium marked the final military defeat of French Emperor Napoleon Bonaparte by forces under the Duke of Wellington and Marshal Blücher?",
         "choices": [
-          "Battle of Austerlitz",
-          "Battle of Trafalgar",
+          "Battle of Leipzig",
           "Battle of Waterloo",
-          "Battle of Leipzig"
+          "Battle of Trafalgar",
+          "Battle of Austerlitz"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Fought on June 18, 1815, Waterloo ended Napoleon’s \"Hundred Days\" return from Elba and reshaped European history."
       }
     ]

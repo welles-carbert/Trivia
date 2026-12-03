@@ -1,283 +1,301 @@
-// Daily Trivia Ladder - Plain JavaScript Engine (No dependencies)
+// Daily Trivia Ladder: plain JavaScript, no libraries.
 (function () {
-  var STORAGE_KEY = 'trivia_ladder_stats_v1';
+  // Ladder #1 plays on this date. Set it to the day the site goes live.
+  // After TRIVIA_LADDERS.length days the ladders start over from #1.
+  var LAUNCH_DATE = '2026-11-20';
+
+  var STATS_KEY = 'trivia_ladder_stats_v1';
+  var PROGRESS_KEY = 'trivia_ladder_progress_v1';
+  var LETTERS = ['A', 'B', 'C', 'D'];
+
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
 
   function getRankInfo(rungs) {
-    if (rungs <= 2) return { title: 'Warming up', message: 'Every climb starts at the bottom! Your brain is stretched and ready for the next run.' };
-    if (rungs <= 4) return { title: 'Sharp', message: 'Nicely done! You cleared the opening stretch with confidence.' };
-    if (rungs <= 6) return { title: 'Clever', message: 'Great climb! You made it past the halfway point where the air starts getting thin.' };
-    if (rungs <= 8) return { title: 'Brilliant', message: 'Impressive work! Those upper rungs take real general-knowledge range.' };
-    if (rungs === 9) return { title: 'Near genius', message: 'One step from the very top! That was an extraordinary climb.' };
-    return { title: 'Summit', message: 'A flawless 10 out of 10! You planted your flag right at the peak today.' };
+    if (rungs <= 2) return { title: 'Warming up', message: 'Every climb starts at the bottom. Tomorrow is a fresh ladder.' };
+    if (rungs <= 4) return { title: 'Sharp', message: 'Nicely done. You cleared the opening stretch with confidence.' };
+    if (rungs <= 6) return { title: 'Clever', message: 'Great climb. You made it past the halfway point, where the air gets thin.' };
+    if (rungs <= 8) return { title: 'Brilliant', message: 'Impressive. Those upper rungs take real range.' };
+    if (rungs === 9) return { title: 'Near genius', message: 'One step from the top. That was an extraordinary climb.' };
+    return { title: 'Summit', message: 'A perfect 10 out of 10. You planted your flag at the peak today.' };
   }
 
-  function getLocalDateString(d) {
-    var dt = d || new Date();
-    var y = dt.getFullYear();
-    var m = String(dt.getMonth() + 1).padStart(2, '0');
-    var day = String(dt.getDate()).padStart(2, '0');
-    return y + '-' + m + '-' + day;
+  function dateString(d) {
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
 
-  function getPreviousDateString(dateStr) {
-    var parts = dateStr.split('-').map(Number);
-    var dt = new Date(parts[0], parts[1] - 1, parts[2]);
-    dt.setDate(dt.getDate() - 1);
-    return getLocalDateString(dt);
+  function dayNumber(str) {
+    var p = str.split('-').map(Number);
+    return Math.floor(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000);
   }
 
-  function getDailyLadderNumber(dateStr, total) {
-    var parts = dateStr.split('-').map(Number);
-    var target = Date.UTC(parts[0], parts[1] - 1, parts[2]);
-    var epoch = Date.UTC(2026, 10, 20);
-    var diffDays = Math.floor((target - epoch) / 86400000);
-    var mod = ((diffDays % total) + total) % total;
-    return mod + 1;
+  function previousDate(str) {
+    var p = str.split('-').map(Number);
+    return dateString(new Date(p[0], p[1] - 1, p[2] - 1));
+  }
+
+  function read(key) {
+    try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; }
+  }
+
+  function write(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
   }
 
   function loadStats() {
-    try {
-      var raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        var parsed = JSON.parse(raw);
-        if (parsed && Array.isArray(parsed.distribution) && parsed.distribution.length === 11) {
-          return parsed;
-        }
-      }
-    } catch (e) {}
-    return {
-      gamesPlayed: 0,
-      currentStreak: 0,
-      bestStreak: 0,
-      lastPlayedDate: null,
-      lastCompletedLadderId: null,
-      lastTodayScore: null,
-      distribution: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-    };
+    var s = read(STATS_KEY);
+    if (s && Array.isArray(s.distribution) && s.distribution.length === 11) return s;
+    return { gamesPlayed: 0, currentStreak: 0, bestStreak: 0, lastPlayedDate: null, lastCompletedLadderId: null, lastTodayScore: null, distribution: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] };
   }
 
-  function saveStats(stats) {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
-    } catch (e) {}
+  function recordDailyResult(rungs, today, ladderId) {
+    var s = loadStats();
+    if (s.lastPlayedDate === today) return;
+    s.currentStreak = s.lastPlayedDate === previousDate(today) ? s.currentStreak + 1 : 1;
+    s.bestStreak = Math.max(s.bestStreak, s.currentStreak);
+    s.gamesPlayed += 1;
+    s.lastPlayedDate = today;
+    s.lastCompletedLadderId = ladderId;
+    s.lastTodayScore = rungs;
+    s.distribution[rungs] += 1;
+    write(STATS_KEY, s);
+    write(PROGRESS_KEY, null);
   }
 
-  function recordDailyResult(rungsReached, todayStr, ladderId) {
-    var stats = loadStats();
-    if (stats.lastPlayedDate === todayStr) return stats;
-    var yesterday = getPreviousDateString(todayStr);
-    var isConsecutive = stats.lastPlayedDate === yesterday;
-    stats.currentStreak = isConsecutive ? stats.currentStreak + 1 : 1;
-    stats.bestStreak = Math.max(stats.bestStreak, stats.currentStreak);
-    stats.gamesPlayed += 1;
-    stats.lastPlayedDate = todayStr;
-    stats.lastCompletedLadderId = ladderId;
-    stats.lastTodayScore = rungsReached;
-    stats.distribution[rungsReached] = (stats.distribution[rungsReached] || 0) + 1;
-    saveStats(stats);
-    return stats;
+  function siteHome() {
+    return window.location.href.split('?')[0].split('#')[0].replace(/[^\/]*$/, '');
   }
 
-  function formatShareText(ladderId, rungs, url) {
-    var rank = getRankInfo(rungs).title;
-    var filled = '🟩'.repeat(rungs);
-    var empty = '⬜'.repeat(10 - rungs);
-    var cleanUrl = url.split('?')[0].split('#')[0];
-    return 'Trivia Ladder #' + ladderId + ': ' + rungs + '/10 ' + rank + '\n' + filled + empty + '\n' + cleanUrl;
+  function shareText(ladderId, rungs) {
+    return 'Trivia Ladder #' + ladderId + ': ' + rungs + '/10 ' + getRankInfo(rungs).title + '\n' +
+      '🟩'.repeat(rungs) + '⬜'.repeat(10 - rungs) + '\n' + siteHome();
+  }
+
+  function copy(text, btn, doneLabel) {
+    function done() { btn.textContent = doneLabel; }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      btn.textContent = ok ? doneLabel : 'Copy failed. Select the text above.';
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else {
+      fallback();
+    }
   }
 
   function mountLadderGame(container, mode) {
     var ladders = window.TRIVIA_LADDERS || [];
     if (!ladders.length) return;
-    var todayStr = getLocalDateString();
-    var params = new URLSearchParams(window.location.search);
-    var beatRaw = params.get('beat');
-    var beat = (beatRaw !== null && /^\d+$/.test(beatRaw) && Number(beatRaw) <= 10) ? Number(beatRaw) : null;
+    var total = ladders.length;
+    var today = dateString(new Date());
+    var daysIn = dayNumber(today) - dayNumber(LAUNCH_DATE);
+    var dailyId = (((daysIn % total) + total) % total) + 1;
 
-    var dailyId = getDailyLadderNumber(todayStr, ladders.length);
-    var activeId = mode === 'daily' ? dailyId : ((dailyId % ladders.length) + 1);
-    var stats = loadStats();
+    var beatRaw = new URLSearchParams(window.location.search).get('beat');
+    var beat = (beatRaw !== null && /^\d{1,2}$/.test(beatRaw) && Number(beatRaw) <= 10) ? Number(beatRaw) : null;
 
-    var currentRungIndex = 0;
-    var selectedChoice = null;
-    var isClimbOver = (mode === 'daily' && stats.lastPlayedDate === todayStr && stats.lastCompletedLadderId === activeId);
-    var rungsReached = (isClimbOver && stats.lastTodayScore !== null) ? stats.lastTodayScore : 0;
-
-    function getActiveLadder() {
-      for (var i = 0; i < ladders.length; i++) {
-        if (ladders[i].id === activeId) return ladders[i];
+    // Practice only uses ladders whose day has already passed, never today's or a future one.
+    function pastIds() {
+      var ids = [];
+      for (var i = 1; i <= total; i++) {
+        if (i === dailyId) continue;
+        if (daysIn >= total || i < dailyId) ids.push(i);
       }
+      if (!ids.length) for (var j = 1; j <= total; j++) if (j !== dailyId) ids.push(j);
+      return ids;
+    }
+
+    function randomPastId(exclude) {
+      var ids = pastIds().filter(function (id) { return id !== exclude; });
+      return ids.length ? ids[Math.floor(Math.random() * ids.length)] : pastIds()[0];
+    }
+
+    var activeId = mode === 'daily' ? dailyId : randomPastId(null);
+    var rungIndex = 0;
+    var rungsReached = 0;
+    var selected = null;
+    var over = false;
+
+    if (mode === 'daily') {
+      var stats = loadStats();
+      if (stats.lastPlayedDate === today && stats.lastCompletedLadderId === activeId) {
+        over = true;
+        rungsReached = stats.lastTodayScore || 0;
+      } else {
+        var prog = read(PROGRESS_KEY);
+        if (prog && prog.date === today && prog.id === activeId) {
+          rungIndex = prog.rungs;
+          rungsReached = prog.rungs;
+        }
+      }
+    }
+
+    function ladder() {
+      for (var i = 0; i < total; i++) if (ladders[i].id === activeId) return ladders[i];
       return ladders[0];
     }
 
     function render() {
-      var ladder = getActiveLadder();
-      var q = ladder.questions[currentRungIndex];
-      var html = '';
+      var l = ladder();
+      var q = l.questions[rungIndex];
+      var h = '';
 
       if (mode === 'daily' && beat !== null) {
-        html += '<div class="challenge-banner">Your friend reached rung ' + beat + '. Can you beat it?</div>';
+        h += '<div class="challenge-banner">Your friend reached rung ' + beat + '. Can you beat it?' +
+          (over ? ' You reached rung ' + rungsReached + '.' : '') + '</div>';
       }
 
       if (mode === 'practice') {
-        html += '<div class="card-box" style="margin-bottom:1.25rem;display:flex;justify-content:space-between;align-items:center;">' +
-          '<span><strong>Practice Mode:</strong> Playing Ladder #' + ladder.id + ' (does not affect streak)</span>' +
-          '<button type="button" id="btn-random-ladder" class="btn-secondary" style="padding:0.35rem 0.75rem;font-size:0.82rem;">Random Past Ladder</button>' +
-          '</div>';
+        h += '<div class="practice-bar"><span>Practice ladder #' + l.id + '. Does not count toward your streak.</span>' +
+          '<button type="button" id="btn-another" class="btn-secondary btn-small">Another ladder</button></div>';
       }
 
-      html += '<h1>' + (mode === 'daily' ? "Today’s Climb · Trivia Ladder #" + ladder.id : "Practice Climb · Trivia Ladder #" + ladder.id) + '</h1>';
-      html += '<p style="color:var(--muted);margin-top:-0.4rem;">10 questions from easy to hard. One wrong answer ends the climb.</p>';
+      h += '<p class="ladder-label">' + (mode === 'daily' ? 'Trivia Ladder #' + l.id + ' · ' + today : 'Trivia Ladder #' + l.id) + '</p>';
 
-      html += '<div class="rungs-bar">';
+      h += '<div class="rungs-bar" aria-label="Rungs climbed: ' + rungsReached + ' of 10">';
       for (var r = 0; r < 10; r++) {
         var cls = 'rung-box';
         if (r < rungsReached) cls += ' cleared';
-        else if (!isClimbOver && r === currentRungIndex && selectedChoice !== null && selectedChoice !== q.answer) cls += ' failed';
-        else if (isClimbOver && rungsReached < 10 && r === rungsReached) cls += ' failed';
-        else if (!isClimbOver && r === currentRungIndex) cls += ' current';
-        html += '<div class="' + cls + '">' + (r + 1) + '</div>';
+        else if (over && rungsReached < 10 && r === rungsReached) cls += ' failed';
+        else if (!over && r === rungIndex && selected !== null && selected !== q.answer) cls += ' failed';
+        else if (!over && r === rungIndex) cls += ' current';
+        h += '<div class="' + cls + '">' + (r + 1) + '</div>';
       }
-      html += '</div>';
+      h += '</div>';
 
-      if (!isClimbOver) {
-        html += '<div style="font-size:0.85rem;font-weight:600;color:var(--accent);">Rung ' + q.rung + ' of 10 · ' + q.topic + '</div>';
-        html += '<h2 style="margin-top:0.35rem;">' + q.q + '</h2>';
-        var letters = ['A', 'B', 'C', 'D'];
+      if (!over) {
+        h += '<p class="rung-meta">Rung ' + q.rung + ' of 10 · ' + esc(q.topic) + '</p>';
+        h += '<h2 class="question">' + esc(q.q) + '</h2>';
         for (var c = 0; c < 4; c++) {
           var bCls = 'choice-btn';
-          if (selectedChoice !== null) {
+          if (selected !== null) {
             if (c === q.answer) bCls += ' correct';
-            else if (c === selectedChoice) bCls += ' wrong';
+            else if (c === selected) bCls += ' wrong';
           }
-          html += '<button type="button" class="' + bCls + '" data-choice="' + c + '" ' + (selectedChoice !== null ? 'disabled' : '') + '>' +
-            '<span><strong>' + letters[c] + '.</strong> ' + q.choices[c] + '</span>' +
-            '</button>';
+          h += '<button type="button" class="' + bCls + '" data-choice="' + c + '"' + (selected !== null ? ' disabled' : '') + '>' +
+            '<strong>' + LETTERS[c] + '.</strong> ' + esc(q.choices[c]) + '</button>';
         }
-
-        if (selectedChoice !== null) {
-          var right = selectedChoice === q.answer;
-          html += '<div class="card-box">' +
-            '<p style="margin:0 0 0.5rem;font-weight:600;">' + (right ? 'Spot on!' : 'Good try! The correct answer was ' + q.choices[q.answer] + '.') + '</p>' +
-            '<p style="margin:0 0 1rem;color:var(--muted);">' + q.why + '</p>' +
-            '<button type="button" id="btn-next-rung" class="btn-primary">' +
-            (right ? (currentRungIndex === 9 ? 'See Final Result' : 'Climb to Rung ' + (q.rung + 1)) : 'See Final Score') +
+        if (selected !== null) {
+          var right = selected === q.answer;
+          h += '<div class="card-box" aria-live="polite">' +
+            '<p class="verdict">' + (right ? 'Spot on!' : 'Good try. The answer was ' + esc(q.choices[q.answer]) + '.') + '</p>' +
+            '<p class="why">' + esc(q.why) + '</p>' +
+            '<button type="button" id="btn-next" class="btn-primary">' +
+            (right ? (rungIndex === 9 ? 'See your result' : 'Climb to rung ' + (q.rung + 1)) : 'See your result') +
             '</button></div>';
         }
       } else {
         var rank = getRankInfo(rungsReached);
-        var sharePreview = formatShareText(ladder.id, rungsReached, window.location.href);
-        html += '<div class="card-box">' +
-          '<h2>' + rungsReached + '/10 Rungs · Rank: ' + rank.title + '</h2>' +
-          '<p>' + rank.message + '</p>' +
-          '<pre style="background:#fff;padding:0.85rem;border:1px solid var(--border);border-radius:6px;overflow-x:auto;">' + sharePreview + '</pre>' +
-          '<div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1rem;">' +
-          '<button type="button" id="btn-copy-result" class="btn-primary">Copy result</button>' +
-          '<button type="button" id="btn-challenge-friend" class="btn-secondary">Challenge a friend</button>' +
-          '</div>' +
-          '<p style="font-size:0.8rem;color:var(--muted);margin-top:1rem;">Rank titles: 0-2 Warming up · 3-4 Sharp · 5-6 Clever · 7-8 Brilliant · 9 Near genius · 10 Summit</p>' +
-          '</div>';
+        h += '<div class="card-box result">' +
+          '<h2>' + rungsReached + '/10 rungs · ' + rank.title + '</h2>' +
+          '<p>' + rank.message + '</p>';
+        if (mode === 'daily') {
+          h += '<pre class="share-preview">' + esc(shareText(l.id, rungsReached)) + '</pre>' +
+            '<div class="btn-row">' +
+            '<button type="button" id="btn-copy" class="btn-primary">Copy result</button>' +
+            '<button type="button" id="btn-challenge" class="btn-secondary">Challenge a friend</button>' +
+            '</div>' +
+            '<p class="small">A new ladder appears at midnight your time. Want more now? <a href="practice.html">Play a practice ladder</a>.</p>';
+        } else {
+          h += '<div class="btn-row"><button type="button" id="btn-again" class="btn-primary">Play another ladder</button></div>';
+        }
+        h += '</div>';
       }
 
-      container.innerHTML = html;
+      container.innerHTML = h;
 
-      var choiceBtns = container.querySelectorAll('[data-choice]');
-      choiceBtns.forEach(function (btn) {
+      container.querySelectorAll('[data-choice]').forEach(function (btn) {
         btn.addEventListener('click', function () {
-          if (selectedChoice !== null) return;
-          selectedChoice = Number(btn.getAttribute('data-choice'));
-          if (selectedChoice === q.answer) {
-            rungsReached += 1;
+          if (selected !== null) return;
+          selected = Number(btn.getAttribute('data-choice'));
+          var right = selected === q.answer;
+          if (right) rungsReached += 1;
+          if (mode === 'daily') {
+            if (!right || rungIndex === 9) recordDailyResult(rungsReached, today, l.id);
+            else write(PROGRESS_KEY, { date: today, id: l.id, rungs: rungsReached });
           }
           render();
+          var next = container.querySelector('#btn-next');
+          if (next) next.focus({ preventScroll: true });
         });
       });
 
-      var nextBtn = container.querySelector('#btn-next-rung');
-      if (nextBtn) {
-        nextBtn.addEventListener('click', function () {
-          if (selectedChoice === q.answer && currentRungIndex < 9) {
-            currentRungIndex += 1;
-            selectedChoice = null;
-          } else {
-            if (mode === 'daily') {
-              recordDailyResult(rungsReached, todayStr, ladder.id);
-            }
-            isClimbOver = true;
-          }
-          render();
-        });
-      }
+      var nextBtn = container.querySelector('#btn-next');
+      if (nextBtn) nextBtn.addEventListener('click', function () {
+        if (selected === q.answer && rungIndex < 9) {
+          rungIndex += 1;
+          selected = null;
+        } else {
+          over = true;
+        }
+        render();
+        container.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      });
 
-      var copyBtn = container.querySelector('#btn-copy-result');
-      if (copyBtn) {
-        copyBtn.addEventListener('click', function () {
-          var txt = formatShareText(ladder.id, rungsReached, window.location.href);
-          navigator.clipboard && navigator.clipboard.writeText(txt);
-          copyBtn.textContent = 'Result copied!';
-        });
-      }
+      var copyBtn = container.querySelector('#btn-copy');
+      if (copyBtn) copyBtn.addEventListener('click', function () {
+        copy(shareText(l.id, rungsReached), copyBtn, 'Result copied');
+      });
 
-      var challBtn = container.querySelector('#btn-challenge-friend');
-      if (challBtn) {
-        challBtn.addEventListener('click', function () {
-          var clean = window.location.href.split('?')[0].split('#')[0];
-          var link = clean + '?beat=' + rungsReached;
-          navigator.clipboard && navigator.clipboard.writeText(link);
-          challBtn.textContent = 'Challenge link (?beat=' + rungsReached + ') copied!';
-        });
-      }
+      var challBtn = container.querySelector('#btn-challenge');
+      if (challBtn) challBtn.addEventListener('click', function () {
+        copy(siteHome() + '?beat=' + rungsReached, challBtn, 'Challenge link copied');
+      });
 
-      var randBtn = container.querySelector('#btn-random-ladder');
-      if (randBtn) {
-        randBtn.addEventListener('click', function () {
-          activeId = (activeId % ladders.length) + 1;
-          currentRungIndex = 0;
-          selectedChoice = null;
-          rungsReached = 0;
-          isClimbOver = false;
-          render();
-        });
+      function newPractice() {
+        activeId = randomPastId(activeId);
+        rungIndex = 0;
+        rungsReached = 0;
+        selected = null;
+        over = false;
+        render();
       }
+      var another = container.querySelector('#btn-another');
+      if (another) another.addEventListener('click', newPractice);
+      var again = container.querySelector('#btn-again');
+      if (again) again.addEventListener('click', newPractice);
     }
 
     render();
   }
 
   function mountStats(container) {
-    var stats = loadStats();
-    var maxVal = Math.max.apply(null, [1].concat(stats.distribution));
-    var html = '<h1>Your Climbing Stats</h1>' +
-      '<p style="color:var(--muted);">Stored privately in your browser’s localStorage.</p>' +
-      '<div class="stats-grid">' +
-      '<div class="stat-tile"><div>Games played</div><div class="stat-value">' + stats.gamesPlayed + '</div></div>' +
-      '<div class="stat-tile"><div>Current streak</div><div class="stat-value">' + stats.currentStreak + '</div></div>' +
-      '<div class="stat-tile"><div>Best streak</div><div class="stat-value">' + stats.bestStreak + '</div></div>' +
-      '</div>' +
-      '<h2>Rungs Reached</h2>';
-
+    var s = loadStats();
+    var maxVal = Math.max.apply(null, [1].concat(s.distribution));
+    var h = '<div class="stats-grid">' +
+      '<div class="stat-tile"><div>Games played</div><div class="stat-value">' + s.gamesPlayed + '</div></div>' +
+      '<div class="stat-tile"><div>Current streak</div><div class="stat-value">' + s.currentStreak + '</div></div>' +
+      '<div class="stat-tile"><div>Best streak</div><div class="stat-value">' + s.bestStreak + '</div></div>' +
+      '</div><h2>Rungs reached</h2>';
     for (var r = 10; r >= 0; r--) {
-      var count = stats.distribution[r] || 0;
+      var count = s.distribution[r] || 0;
       var pct = count > 0 ? Math.max(8, Math.round((count / maxVal) * 100)) : 0;
-      html += '<div class="bar-row">' +
-        '<div style="width:65px;text-align:right;font-weight:600;">Rung ' + r + '</div>' +
-        '<div class="bar-track">' +
-        (count > 0 ? '<div class="bar-fill" style="width:' + pct + '%;">' + count + '</div>' : '<span style="padding:0 8px;color:#94a3b8;">0</span>') +
-        '</div>' +
-        '<div style="width:95px;color:var(--muted);font-size:0.8rem;">' + getRankInfo(r).title + '</div>' +
-        '</div>';
+      h += '<div class="bar-row"><div class="bar-label">' + r + '</div><div class="bar-track">' +
+        (count > 0 ? '<div class="bar-fill" style="width:' + pct + '%">' + count + '</div>' : '<span class="bar-zero">0</span>') +
+        '</div><div class="bar-rank">' + getRankInfo(r).title + '</div></div>';
     }
-    container.innerHTML = html;
+    container.innerHTML = h;
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    var dailyRoot = document.getElementById('daily-ladder-root');
-    if (dailyRoot) mountLadderGame(dailyRoot, 'daily');
-
-    var practiceRoot = document.getElementById('practice-ladder-root');
-    if (practiceRoot) mountLadderGame(practiceRoot, 'practice');
-
-    var statsRoot = document.getElementById('stats-root');
-    if (statsRoot) mountStats(statsRoot);
+    var d = document.getElementById('daily-ladder-root');
+    if (d) mountLadderGame(d, 'daily');
+    var p = document.getElementById('practice-ladder-root');
+    if (p) mountLadderGame(p, 'practice');
+    var st = document.getElementById('stats-root');
+    if (st) mountStats(st);
   });
 })();

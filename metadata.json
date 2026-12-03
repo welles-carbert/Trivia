@@ -1,6 +1,0 @@
-{
-  "name": "Daily Trivia Ladder",
-  "description": "A daily general-knowledge trivia game with 10 multiple-choice questions that climb from easy to hard. Reach the summit, build your streak, and challenge friends.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
